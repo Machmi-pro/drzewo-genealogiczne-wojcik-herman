@@ -143,7 +143,7 @@
     "Akt ten obecnym, niepiśmiennym, został przeczytany, a następnie przez nas podpisany.",
     "Ks. Ew. Pik[…], urzędnik stanu cywilnego."
    ],
-   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Niepewne jest nazwisko świadka Mycka, a nazwiska księdza w podpisie nie udało się odczytać w całości. Nazwisko matki Adama, Plesiewicz, jest w akcie wyraźne, ale różni się od aktu jej ślubu z 1861 roku (Klesiewicz) i aktu zgonu z 1912 roku (Kliszewicz)."
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Niepewne jest nazwisko świadka Mycka, a nazwiska księdza w podpisie nie udało się odczytać w całości. Nazwisko matki Adama, Plesiewicz, jest w akcie wyraźne, ale różni się od aktu jej ślubu z 1861 roku (Klesiewicz), aktu zgonu męża z 1881 roku (Lisiewicz) i aktu jej zgonu z 1912 roku (Kliszewicz)."
   },
   "franciszka-dawidowska-1903": {
    "jezyk": "rosyjski",
@@ -180,6 +180,22 @@
     "Ks. J. Śliwiński, urzędnik stanu cywilnego."
    ],
    "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwiska chrzestnych są zapisane tylko po rosyjsku, więc polska pisownia jest przypuszczalna. Nazwisko Kołłątaj potwierdzają inne akty rodziny z Romanowa, a Gryzek pozostaje niepewne."
+  },
+  "franciszek-dawidowski-1881": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "30. Ольшова Домбровка. Францъ Давидовскій /Franciszek Dawidowski/.",
+    "Состоялось въ Гловачовѣ одинадцатаго /двадцать третьяго/ Февраля тысяча восемьсотъ восемьдесятъ перваго года въ десять часовъ утра. Явились Янъ Сулковскій тридцати лѣтъ и Францъ Грущиньскій тридцати восьми лѣтъ отъ роду, крестьяне жительствующіе въ деревнѣ Ольшова Домбровка и объявили Намъ что восьмого /двадцатаго/ Февраля текущаго года въ восемь часовъ вечера умеръ въ этойже деревнѣ Францъ Давидовскій /Franciszek Dawidowski/ крестьянинъ сорока лѣтъ отъ роду, сынъ Войцѣха Давидовскаго /Wojciecha Dawidowskiego/ и жены его Маріянны Давидовской /Marjanny Dawidowskiej/, оставивъ послѣ себя овдовѣвшую жену Маріянну урожденную Лисевичъ /Marjannę z Lisiewiczów/.",
+    "По наочномъ удостовѣреніи о кончинѣ Франца Давидовскаго, Актъ сей объявляющимъ безграмотнымъ прочитанъ, затѣмъ Нами подписанъ.",
+    "Ксендзъ Евстахій [nazwisko nieczytelne], исполн. гр. ак. состоянія"
+   ],
+   "przeklad": [
+    "30. Olszowa Dąbrówka. Franciszek Dawidowski.",
+    "Działo się w Głowaczowie jedenastego (dwudziestego trzeciego) lutego tysiąc osiemset osiemdziesiątego pierwszego roku o dziesiątej rano. Stawili się Jan Sułkowski, lat trzydzieści, i Franciszek Gruszczyński, lat trzydzieści osiem, włościanie zamieszkali we wsi Olszowa Dąbrówka, i oświadczyli nam, że ósmego (dwudziestego) lutego bieżącego roku o ósmej wieczorem zmarł w tejże wsi Franciszek Dawidowski, włościanin, lat czterdzieści, syn Wojciecha Dawidowskiego i żony jego Marianny Dawidowskiej, zostawiwszy po sobie owdowiałą żonę Mariannę z domu Lisiewicz.",
+    "Po naocznym przekonaniu się o zgonie Franciszka Dawidowskiego akt ten zgłaszającym niepiśmiennym został odczytany, a następnie przez nas podpisany.",
+    "Ksiądz Eustachy [nazwisko nieczytelne], utrzymujący akta stanu cywilnego"
+   ],
+   "uwaga": "Odczyt ze skanu. Najmniej pewne jest nazwisko drugiego świadka (Gruszczyński)."
   },
   "marianna-dawidowska-1912": {
    "jezyk": "rosyjski",
@@ -2199,7 +2215,7 @@
       "Dawidowska"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (23 lata). Według starego stylu zmarła 22 marca. Nazwisko rodowe w aktach: Klesiewicz (1861), Plesiewicz (1888), Kliszewicz (1912)."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (23 lata). Według starego stylu zmarła 22 marca. Nazwisko rodowe w aktach: Klesiewicz (1861), Lisiewicz (1881), Plesiewicz (1888), Kliszewicz (1912)."
    },
    "on": {
     "imie": "Franciszek",
@@ -2207,17 +2223,26 @@
     "ur": "ok. 1837",
     "ur_miejsce": "Olszowa Dąbrówka",
     "zm": "1881",
+    "zm_data": "20 lutego 1881",
     "zm_miejsce": "Olszowa Dąbrówka",
     "ojciec": "Wojciech Dawidowski",
     "matka": "Marianna",
     "rodzice": "marianna-i-wojciech",
     "fakty": [
      [
+      "Wiek",
+      "40 lat (według aktu zgonu)"
+     ],
+     [
       "Ślub",
       "11 listopada 1861, Głowaczów"
+     ],
+     [
+      "Stan",
+      "włościanin"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (24 lata)."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (24 lata). Według aktu zgonu byłby to rok ok. 1841. Według starego stylu zmarł 8 lutego."
    },
    "lista_dzieci": [
     {
@@ -2296,7 +2321,7 @@
        "tytul": "Marianna i Franciszek",
        "elementy": [
         {
-         "akapit": "Znanych jest ośmioro ich dzieci. Franciszek zmarł w Olszowej Dąbrówce w 1881 roku (akt nr 30). Marianna przeżyła go o ponad 30 lat i zmarła tam jako wdowa w 1912 roku (akt nr 99)."
+         "akapit": "Znanych jest ośmioro ich dzieci. Franciszek zmarł w Olszowej Dąbrówce w lutym 1881 roku. Marianna przeżyła go o ponad 30 lat i zmarła tam jako wdowa w 1912 roku (akt nr 99)."
         },
         {
          "punkty": [
@@ -2313,6 +2338,35 @@
           "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
           "url": "https://geneteka.genealodzy.pl/"
          }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Śmierć Franciszka",
+     "lata": "20 lutego 1881",
+     "historie": [
+      {
+       "tytul": "Akt zgonu Franciszka",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/franciszek-dawidowski-akt-zgonu-1881.jpg",
+          "podpis": "Akt zgonu Franciszka Dawidowskiego, w języku rosyjskim",
+          "zrodlo": "Parafia Głowaczów, akt nr 30/1881. Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/9a8c6d025fe93dfd6f641b28d9f2dc8b78e11448157ef1bbe56b0486db4aca4c",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Franciszek zmarł w Olszowej Dąbrówce 20 lutego 1881 roku o ósmej wieczorem. Akt podaje, że miał 40 lat, był włościaninem, synem Wojciecha i Marianny Dawidowskich. Zostawił żonę Mariannę, której nazwisko rodowe zapisano tu jako Lisiewicz."
+        },
+        {
+         "akapit": "Zgon zgłosili trzy dni później w Głowaczowie włościanie z Olszowej Dąbrówki: Jan Sułkowski, lat 30, i Franciszek Gruszczyński, lat 38."
+        },
+        {
+         "akt": "franciszek-dawidowski-1881"
         }
        ]
       }
