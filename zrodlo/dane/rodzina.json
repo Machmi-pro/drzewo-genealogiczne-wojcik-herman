@@ -19,7 +19,18 @@
   "6": "Pokolenie 6",
   "4.5": "Rodzeństwo pokolenia 4"
  },
- "akty": {},
+ "akty": {
+  "helena-i-jozef-1841": {
+   "jezyk": "polski",
+   "oryginal": [
+    "Nr 5. Romanów Wieś.",
+    "Jadach Józef wdowiec z Heleną Burzyńską Panną. — Działo się w mieście Jedlińsku, dnia dwudziestego Lutego, tysiąc ośmset czterdziestego pierwszego Roku, o godzinie trzeciej z południa. — Wiadomo czynimy, iż w przytomności świadków Adama Korzeniowskiego, lat dwadzieścia cztery, i Józefa Walczaka lat czterdzieści mających, obudwóch włościan z Romanowa, zawarte zostało na dniu dzisiejszym religijnie małżeństwo, między Józefem Jadachem wdowcem, włościaninem z Romanowa, synem już nieżyjących Łukasza i Maryanny z Barochów małżonków Jadachów, urodzonym w Gallicyi Austryackiej, lat czterdzieści mającym — a Heleną Burzyńską Panną z Romanowa, córką żyjących Rodziców Antoniego i Maryanny małżonków Burzyńskich, urodzoną we wsi Romanowie, i na teraz przy Rodzicach zostającą, lat dwadzieścia dwa mającą.",
+    "Małżeństwo to poprzedziły trzy zapowiedzie, w dniach trzydziestym pierwszym Stycznia, siódmym i czternastym Lutego, bieżącego roku, w Parafii miejscowej Jedlińsko. — Tamowanie małżeństwa nie zaszło. — Małżonkowie nowi oświadczają, iż nie zawarli umowy przedślubnej.",
+    "Akt ten stawającym i świadkom przeczytany, a że pisać nieumieją, przez Nas tylko podpisany został. — X. Jan Kloczkowski Proboszcz Jedliński."
+   ],
+   "uwaga": "Odczyt ze skanu. Najmniej pewne są nazwiska: Walczak, Kloczkowski i „z Barochów” (w indeksie Boroch)."
+  }
+ },
  "pary": [
   {
    "id": "teresa-i-edward",
@@ -427,7 +438,8 @@
    "ona": {
     "imie": "Katarzyna",
     "nazwisko": "Jadach",
-    "ur": "ok. 1844",
+    "ur": "1844",
+    "ur_miejsce": "Romanów Kolonia",
     "zm": "1909",
     "zm_data": "15 lutego 1909",
     "zm_miejsce": "Urbanów",
@@ -448,7 +460,7 @@
       "Wójcik"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (17 lat). Według aktu zgonu byłby to rok ok. 1849."
+    "uwaga": "Rok urodzenia według aktu nr 18 z 1844 roku. W akcie zgonu wiek jest zaniżony."
    },
    "on": {
     "imie": "Karol",
@@ -845,25 +857,281 @@
    "ona": {
     "imie": "Helena",
     "nazwisko": "Burzyńska",
+    "ur": "ok. 1819",
+    "ur_miejsce": "Romanów",
+    "ojciec": "Antoni Burzyński",
+    "matka": "Marianna",
+    "rodzice": "marianna-i-antoni",
+    "fakty": [
+     [
+      "Ślub",
+      "20 lutego 1841, Jedlińsk"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Jadach"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (22 lata)."
+   },
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Jadach",
+    "ur": "ok. 1801",
+    "ur_miejsce": "Galicja (zabór austriacki)",
+    "ojciec": "Łukasz Jadach",
+    "matka": "Marianna z d. Boroch",
+    "rodzice": "marianna-i-lukasz",
+    "fakty": [
+     [
+      "Ślub",
+      "20 lutego 1841, Jedlińsk"
+     ],
+     [
+      "Zawód",
+      "włościanin"
+     ],
+     [
+      "Mieszkał",
+      "Romanów"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (40 lat). Był wtedy wdowcem, imienia pierwszej żony akt nie podaje."
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Teofila",
+     "opis": "ur. 1841, Romanów, zm. 1879, Romanów Kolonia; mąż: Walenty Marszałek"
+    },
+    {
+     "imie": "Katarzyna",
+     "opis": "ur. 1844, Romanów Kolonia, zm. 1909, Urbanów; mąż: Karol Wójcik",
+     "strona": "katarzyna-i-karol"
+    },
+    {
+     "imie": "Marianna",
+     "opis": "ur. 1845, zm. 1847, Romanów Kolonia"
+    },
+    {
+     "imie": "Ludwika",
+     "opis": "ur. 1847, zm. 1847, Romanów Kolonia"
+    },
+    {
+     "imie": "Franciszek",
+     "opis": "ur. 1848, zm. 1849, Romanów Kolonia"
+    },
+    {
+     "imie": "Anna",
+     "opis": "ur. 1850, Romanów Kolonia, zm. 1904, Jedlińsk; mąż: Adam Juga"
+    },
+    {
+     "imie": "Aniela",
+     "opis": "ur. 1852, Romanów Kolonia, zm. 1887, Jedlińsk; mąż: Piotr Jastrzębski"
+    },
+    {
+     "imie": "Marianna",
+     "opis": "ur. 1857, Romanów Kolonia"
+    },
+    {
+     "imie": "Stanisław",
+     "opis": "ur. 1859, zm. 1892, Romanów Kolonia; żona: Magdalena Michałowska"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "20 lutego 1841",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Heleny i Józefa",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/helena-i-jozef-jadach-akt-slubu-1841.jpg",
+          "podpis": "Akt ślubu Heleny i Józefa, w języku polskim",
+          "zrodlo": "Parafia Jedlińsk, akt nr 5/1841 (duplikat aktów z 1841 roku). Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/eafe283f6416690f06a66579ee103a778e307e67e0b25a8cc3d8f17bb630780f",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Helena i Józef pobrali się w Jedlińsku 20 lutego 1841 roku o trzeciej po południu. Józef był wdowcem, miał 40 lat i był włościaninem z Romanowa. Urodził się w Galicji, w zaborze austriackim, a jego rodzice już nie żyli. Helena miała 22 lata. Urodziła się w Romanowie i mieszkała tam z rodzicami."
+        },
+        {
+         "akapit": "Świadkami byli włościanie z Romanowa: Adam Korzeniowski, lat 24, i Józef Walczak, lat 40. Nikt z obecnych nie umiał pisać, więc akt podpisał tylko proboszcz."
+        },
+        {
+         "akt": "helena-i-jozef-1841"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1841–1909",
+     "historie": [
+      {
+       "tytul": "Dziewięcioro dzieci",
+       "elementy": [
+        {
+         "akapit": "W Romanowie urodziło się dziewięcioro znanych dzieci Heleny i Józefa. Troje z nich, Marianna, Ludwika i Franciszek, zmarło w latach 1847–1849."
+        },
+        {
+         "punkty": [
+          "Teofila: urodzenie 1841, akt nr 79; ślub 1858, akt nr 3; zgon 1879, akt nr 46.",
+          "Katarzyna: urodzenie 1844, akt nr 18; ślub 1861, akt nr 12; zgon 1909, akt nr 11.",
+          "Marianna: urodzenie 1845, akt nr 30; zgon 1847, akt nr 25.",
+          "Ludwika: urodzenie 1847, akt nr 46; zgon 1847, akt nr 73.",
+          "Franciszek: urodzenie 1848, akt nr 49; zgon 1849, akt nr 15.",
+          "Anna: urodzenie 1850, akt nr 45; ślub 1890, akt nr 7; zgon 1904, akt nr 98.",
+          "Aniela: urodzenie 1852, akt nr 16; ślub 1884, akt nr 16; zgon 1887, akt nr 81.",
+          "Marianna: urodzenie 1857, akt nr 4.",
+          "Stanisław: urodzenie 1859, akt nr 51; ślub 1886, parafia Lisów, akt nr 4; zgon 1892, akt nr 25."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk i Lisów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      },
+      {
+       "tytul": "Małżeństwa dzieci",
+       "elementy": [
+        {
+         "punkty": [
+          "Teofila: w 1858 roku z Walentym Marszałkiem, synem Jana i Marianny z domu Gierosińskiej.",
+          "Katarzyna: w 1861 roku z Karolem Wójcikiem.",
+          "Aniela: w 1884 roku z Piotrem Jastrzębskim, synem Łukasza i Cecylii z domu Chudzińskiej.",
+          "Stanisław: w 1886 roku w parafii Lisów z Magdaleną Michałowską, córką Andrzeja i Marianny z domu Lewandowskiej.",
+          "Anna: w 1890 roku z Adamem Jugą, synem Franciszka i Katarzyny z domu Grabowiec."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk i Lisów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marianna-i-antoni",
+   "pokolenie": 6,
+   "podtytul": "rodzice Heleny Burzyńskiej",
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "(nazwisko nieznane)",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Burzyńska"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Antoni",
+    "nazwisko": "Burzyński",
+    "fakty": [
+     [
+      "Mieszkał",
+      "Romanów"
+     ]
+    ]
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Helena",
+     "opis": "ur. ok. 1819, Romanów; po mężu Jadach",
+     "strona": "helena-i-jozef"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1841",
+     "historie": [
+      {
+       "tytul": "Ślub dziecka",
+       "elementy": [
+        {
+         "akapit": "Antoni i Marianna są znani z aktu ślubu córki Heleny z Józefem Jadachem. W lutym 1841 roku oboje żyli, a Helena mieszkała z nimi w Romanowie."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia Jedlińsk, akt ślubu nr 5/1841. Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/eafe283f6416690f06a66579ee103a778e307e67e0b25a8cc3d8f17bb630780f"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marianna-i-lukasz",
+   "pokolenie": 6,
+   "podtytul": "rodzice Józefa Jadacha",
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Boroch",
+    "zm": "przed 1841",
+    "zm_data": "przed lutym 1841",
     "fakty": [
      [
       "Nazwisko po mężu",
       "Jadach"
      ]
-    ]
+    ],
+    "uwaga": "Nazwisko według indeksu. W akcie zapis wygląda na „z Barochów”."
    },
    "on": {
-    "imie": "Józef",
-    "nazwisko": "Jadach"
+    "imie": "Łukasz",
+    "nazwisko": "Jadach",
+    "zm": "przed 1841",
+    "zm_data": "przed lutym 1841"
    },
    "lista_dzieci": [
     {
-     "imie": "Katarzyna",
-     "opis": "ok. 1844–1909; po mężu Wójcik",
-     "strona": "katarzyna-i-karol"
+     "imie": "Józef",
+     "opis": "ur. ok. 1801, Galicja; żona: Helena Burzyńska",
+     "strona": "helena-i-jozef"
     }
    ],
-   "tresc": []
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1841",
+     "historie": [
+      {
+       "tytul": "Ślub dziecka",
+       "elementy": [
+        {
+         "akapit": "Łukasz i Marianna są znani z aktu ślubu syna Józefa z Heleną Burzyńską. W lutym 1841 roku oboje już nie żyli. Ich syn urodził się w Galicji, więc prawdopodobnie tam mieszkała rodzina."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia Jedlińsk, akt ślubu nr 5/1841. Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/eafe283f6416690f06a66579ee103a778e307e67e0b25a8cc3d8f17bb630780f"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "antonina-i-jan",

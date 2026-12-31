@@ -109,6 +109,32 @@
      "katarzyna-i-karol",
      "urodzeni w latach 1864–1870",
      "r"
+    ],
+    [
+     "Katarzyna Jadach",
+     "katarzyna-i-karol",
+     "urodzona w 1844"
+    ],
+    [
+     "Helena Burzyńska",
+     "helena-i-jozef",
+     "urodzona ok. 1819"
+    ],
+    [
+     "Józef Jadach",
+     "helena-i-jozef",
+     "mieszkał tu w 1841"
+    ],
+    [
+     "Rodzeństwo Katarzyny Jadach",
+     "helena-i-jozef",
+     "ośmioro, urodzone w latach 1841–1859",
+     "r"
+    ],
+    [
+     "Antoni i Marianna Burzyńscy",
+     "marianna-i-antoni",
+     "mieszkali tu w 1841"
     ]
    ]
   },
@@ -144,15 +170,41 @@
      "ślub 4 listopada 1861"
     ],
     [
+     "Helena Burzyńska i Józef Jadach",
+     "helena-i-jozef",
+     "ślub 20 lutego 1841"
+    ],
+    [
      "Jan Wójcik i Eugenia Rosiak",
      "sabina-i-stanislaw",
      "ślub 24 listopada 1931",
      "r"
     ],
     [
+     "Aniela i Anna Jadach",
+     "helena-i-jozef",
+     "zmarły w 1887 i 1904",
+     "r"
+    ],
+    [
      "Marianna Wójcik i Kacper Wąsalski",
      "katarzyna-i-karol",
      "ślub w 1893",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "lisow",
+   "n": "Lisów",
+   "kod": "9G33G59C+22",
+   "reg": "jed",
+   "s": "gmina Jedlińsk; kościół parafialny",
+   "e": [
+    [
+     "Stanisław Jadach i Magdalena Michałowska",
+     "helena-i-jozef",
+     "ślub w 1886",
      "r"
     ]
    ]
