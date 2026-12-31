@@ -1,0 +1,1143 @@
+{
+ "rodzina": "Drzewo genealogiczne Wójcik i Herman",
+ "podtytul": "Wójcik • Herman • Życki • Dawidowski",
+ "strona_glowna": "teresa-i-edward",
+ "kolejnosc": [
+  "ona",
+  "on"
+ ],
+ "linie": {
+  "her": "linia Teresy",
+  "his": "linia Edwarda"
+ },
+ "pokolenia": {
+  "1": "Pokolenie 1",
+  "2": "Pokolenie 2",
+  "3": "Pokolenie 3",
+  "4": "Pokolenie 4",
+  "5": "Pokolenie 5",
+  "6": "Pokolenie 6",
+  "4.5": "Rodzeństwo pokolenia 4"
+ },
+ "akty": {},
+ "pary": [
+  {
+   "id": "teresa-i-edward",
+   "pokolenie": 1,
+   "ona": {
+    "imie": "Teresa",
+    "nazwisko": "Wójcik",
+    "ojciec": "Józef Wójcik",
+    "matka": "Maria z d. Życka",
+    "rodzice": "maria-i-jozef",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Herman"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Edward",
+    "nazwisko": "Herman",
+    "ojciec": "Kazimierz Herman",
+    "matka": "Józefa z d. Dawidowska",
+    "rodzice": "jozefa-i-kazimierz",
+    "uwaga": "Rodzice według przekazu rodzinnego, do potwierdzenia w aktach USC."
+   },
+   "lista_dzieci": [],
+   "tresc": [
+    {
+     "tytul": "Skąd pochodzą",
+     "historie": [
+      {
+       "tytul": "Rodzina Teresy",
+       "elementy": [
+        {
+         "akapit": "Przodkowie Teresy ze strony ojca, Wójcikowie, mieszkali w Romanowie i Urbanowie w parafii Jedlińsk. Najstarsi znani to Piotr Wójcik i Katarzyna z domu Niziołek, pradziadkowie jej ojca Józefa. Matka Teresy, Maria Życka, pochodziła z Olszowej Dąbrowy w parafii Głowaczów."
+        }
+       ]
+      },
+      {
+       "tytul": "Rodzina Edwarda",
+       "elementy": [
+        {
+         "akapit": "Ojciec Edwarda, Kazimierz Herman, pochodził z Mogielnicy. Rodzina matki, Dawidowscy, mieszkała w Olszowej Dąbrówce i Sułkowie w parafii Głowaczów. Najstarszy znany przodek w tej linii to Wojciech Dawidowski, zmarły w 1872 roku."
+        },
+        {
+         "akapit": "Obie rodziny łączy jedna wieś: z Olszowej Dąbrowy (w aktach także Olszowa Dąbrówka) pochodziła i matka Teresy, i babcia Edwarda."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maria-i-jozef",
+   "pokolenie": 2,
+   "podtytul": "rodzice Teresy",
+   "ona": {
+    "imie": "Maria",
+    "nazwisko": "Życka",
+    "ojciec": "Józef Życki",
+    "matka": "Anna z d. Piątkowska",
+    "rodzice": "anna-i-jozef-zyccy",
+    "fakty": [
+     [
+      "Pochodziła",
+      "Olszowa Dąbrowa, parafia Głowaczów"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Wójcik"
+     ]
+    ],
+    "uwaga": "W notatkach rodzinnych przy parafii Głowaczów jest niepełna data „od ok. 193…”, do uzupełnienia."
+   },
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Wójcik",
+    "ur": "1911",
+    "ur_miejsce": "Urbanów",
+    "ojciec": "Stanisław Wójcik",
+    "matka": "Sabina z d. Fijołek",
+    "rodzice": "sabina-i-stanislaw"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Teresa",
+     "opis": "mąż: Edward Herman",
+     "strona": "teresa-i-edward"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1911",
+     "historie": [
+      {
+       "tytul": "Urodzenie Józefa",
+       "elementy": [
+        {
+         "akapit": "Józef urodził się w Urbanowie w 1911 roku. Jego urodzenie zapisano w parafii Jedlińsk pod numerem 114. W styczniu 1914 roku zmarła jego matka Sabina, a w marcu 1915 roku młodszy brat Stanisław Marian."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jozefa-i-kazimierz",
+   "pokolenie": 2,
+   "podtytul": "rodzice Edwarda",
+   "ona": {
+    "imie": "Józefa",
+    "nazwisko": "Dawidowska",
+    "matka": "Franciszka Dawidowska",
+    "rodzice": "franciszka-dawidowska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Herman"
+     ]
+    ],
+    "uwaga": "Ojciec nie jest znany z akt."
+   },
+   "on": {
+    "imie": "Kazimierz",
+    "nazwisko": "Herman",
+    "fakty": [
+     [
+      "Pochodził",
+      "Mogielnica"
+     ]
+    ],
+    "uwaga": "Daty i rodzice nieznani."
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Edward",
+     "opis": "żona: Teresa Wójcik",
+     "strona": "teresa-i-edward"
+    }
+   ],
+   "tresc": []
+  },
+  {
+   "id": "sabina-i-stanislaw",
+   "pokolenie": 3,
+   "podtytul": "rodzice Józefa Wójcika",
+   "ona": {
+    "imie": "Sabina",
+    "nazwisko": "Fijołek",
+    "ur": "ok. 1879",
+    "zm": "1914",
+    "zm_data": "8 stycznia 1914",
+    "zm_miejsce": "Urbanów",
+    "ojciec": "Józef Fijołek",
+    "matka": "Urszula z d. Rybska",
+    "rodzice": "urszula-i-jozef",
+    "fakty": [
+     [
+      "Wiek",
+      "35 lat"
+     ],
+     [
+      "Ślub",
+      "21 listopada 1900, Jedlińsk"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Wójcik"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (21 lat) i zgonu (35 lat)."
+   },
+   "on": {
+    "imie": "Stanisław",
+    "nazwisko": "Wójcik",
+    "ur": "1865",
+    "ur_data": "12 października 1865",
+    "ur_miejsce": "Romanów Kolonia",
+    "zm": "1935",
+    "zm_data": "25 marca 1935",
+    "zm_miejsce": "Urbanów",
+    "ojciec": "Karol Wójcik",
+    "matka": "Katarzyna z d. Jadach",
+    "rodzice": "katarzyna-i-karol",
+    "fakty": [
+     [
+      "Wiek",
+      "70 lat (według aktu zgonu)"
+     ],
+     [
+      "Ślub",
+      "21 listopada 1900, Jedlińsk"
+     ],
+     [
+      "Ślub (drugi)",
+      "11 lutego 1914, z Agnieszką z d. Stus"
+     ]
+    ]
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Jan",
+     "opis": "ur. ok. października 1904, zm. 21 maja 1905, Romanów (7 miesięcy)"
+    },
+    {
+     "imie": "Jan",
+     "opis": "ur. 14 grudnia 1908, Urbanów, zm. 16 listopada 1943, Urbanów"
+    },
+    {
+     "imie": "Józef",
+     "opis": "ur. 1911, Urbanów",
+     "strona": "maria-i-jozef"
+    },
+    {
+     "imie": "Stanisław Marian",
+     "opis": "ur. 1913, Urbanów, zm. 22 marca 1915, Urbanów (1 rok i 6 miesięcy)"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Ślub",
+     "lata": "21 listopada 1900",
+     "historie": [
+      {
+       "tytul": "Sabina i Stanisław",
+       "elementy": [
+        {
+         "akapit": "Pobrali się 21 listopada 1900 roku w parafii Jedlińsk. Przy ślubie zapisano miejscowość Romanów. W akcie nr 31 Stanisław jest kawalerem lat 30, a Sabina panną lat 21."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Śmierć Sabiny i drugie małżeństwo",
+     "lata": "1914–1922",
+     "historie": [
+      {
+       "tytul": "Rok 1914",
+       "elementy": [
+        {
+         "akapit": "Sabina zmarła w Urbanowie 8 stycznia 1914 roku, w wieku 35 lat (akt nr 3). Zostawiła trzech małych synów: Jana, Józefa i Stanisława Mariana."
+        },
+        {
+         "akapit": "Miesiąc później, 11 lutego 1914 roku, Stanisław ożenił się z Agnieszką, 26-letnią wdową po Sobczaku (akt nr 11, miejscowość Nowe Zawady). Agnieszka była córką Stanisława Stusa i Katarzyny Kucharskiej. Zmarła w Urbanowie 28 kwietnia 1922 roku, w wieku 34 lat (akt nr 28)."
+        },
+        {
+         "akapit": "Stanisław zmarł w Urbanowie 25 marca 1935 roku (akt nr 19)."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Syn Jan",
+     "lata": "1908–1943",
+     "historie": [
+      {
+       "tytul": "Zabity w czasie okupacji",
+       "elementy": [
+        {
+         "akapit": "Jan urodził się w Urbanowie 14 grudnia 1908 roku (akt nr 119). 24 listopada 1931 roku ożenił się w Jedlińsku z Eugenią Rosiak vel Grosik, lat 24, córką Marianny (akt nr 18)."
+        },
+        {
+         "akapit": "Zmarł w Urbanowie 16 listopada 1943 roku. W akcie zgonu nr 64 jest dopisek „zabity”. Okoliczności jego śmierci nie są wyjaśnione. Tropem mogą być materiały o okupacji powiatu radomskiego i archiwum IPN."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Do sprawdzenia",
+     "historie": [
+      {
+       "tytul": "Niezgodności w aktach",
+       "elementy": [
+        {
+         "punkty": [
+          "Wiek Stanisława: według daty urodzenia z 1865 roku miał przy pierwszym ślubie 35 lat (w akcie 30), a przy drugim 48 (w akcie 40).",
+          "Wiek syna Jana: według daty urodzenia miał w chwili śmierci 34 lata, w akcie zgonu zapisano 36.",
+          "Pierwszy syn Jan: nie znaleziono aktu urodzenia, data jest obliczona z wieku w akcie zgonu nr 61 z 1905 roku.",
+          "Parafia: indeksy podają dla Urbanowa Jedlińsk, a notatki rodzinne Bierwce."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anna-i-jozef-zyccy",
+   "pokolenie": 3,
+   "podtytul": "rodzice Marii Życkiej",
+   "ona": {
+    "imie": "Anna",
+    "nazwisko": "Piątkowska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Życka"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Życki",
+    "uwaga": "Imiona i nazwiska rodziców Marii według notatek rodzinnych."
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Maria",
+     "opis": "z Olszowej Dąbrowy, po mężu Wójcik",
+     "strona": "maria-i-jozef"
+    }
+   ],
+   "tresc": []
+  },
+  {
+   "id": "franciszka-dawidowska",
+   "pokolenie": 3,
+   "podtytul": "babcia Edwarda",
+   "ona": {
+    "imie": "Franciszka",
+    "nazwisko": "Dawidowska",
+    "ur": "1903",
+    "ur_miejsce": "Olszowa Dąbrówka",
+    "ojciec": "Adam Dawidowski",
+    "matka": "Józefa z d. Okleja",
+    "rodzice": "jozefa-i-adam",
+    "uwaga": "Według przekazu rodzinnego nie wyszła za mąż i miała dzieci. Z imienia znana jest Józefa."
+   },
+   "on": {
+    "imie": "",
+    "nazwisko": "",
+    "ur": "",
+    "zm": ""
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Józefa",
+     "opis": "po mężu Herman",
+     "strona": "jozefa-i-kazimierz"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1903–1905",
+     "historie": [
+      {
+       "tytul": "Dzieciństwo Franciszki",
+       "elementy": [
+        {
+         "akapit": "Franciszka urodziła się w Olszowej Dąbrówce w 1903 roku (akt nr 268), jako najmłodsze z siedmiorga znanych dzieci Adama i Józefy. Miała około dwóch lat, gdy w 1905 roku zmarły jej matka i siostra Helena."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "katarzyna-i-karol",
+   "pokolenie": 4,
+   "podtytul": "rodzice Stanisława Wójcika",
+   "ona": {
+    "imie": "Katarzyna",
+    "nazwisko": "Jadach",
+    "ur": "ok. 1844",
+    "zm": "1909",
+    "zm_data": "15 lutego 1909",
+    "zm_miejsce": "Urbanów",
+    "ojciec": "Józef Jadach",
+    "matka": "Helena z d. Burzyńska",
+    "rodzice": "helena-i-jozef",
+    "fakty": [
+     [
+      "Wiek",
+      "60 lat (według aktu zgonu)"
+     ],
+     [
+      "Ślub",
+      "4 listopada 1861, Jedlińsk"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Wójcik"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (17 lat). Według aktu zgonu byłby to rok ok. 1849."
+   },
+   "on": {
+    "imie": "Karol",
+    "nazwisko": "Wójcik",
+    "ur": "ok. 1834",
+    "zm": "1903",
+    "zm_data": "7 października 1903",
+    "zm_miejsce": "Urbanów",
+    "ojciec": "Piotr Wójcik",
+    "matka": "Katarzyna z d. Niziołek",
+    "rodzice": "katarzyna-i-piotr",
+    "fakty": [
+     [
+      "Wiek",
+      "70 lat (według aktu zgonu)"
+     ],
+     [
+      "Ślub",
+      "4 listopada 1861, Jedlińsk"
+     ],
+     [
+      "W akcie ślubu",
+      "Karol Józef Wójcik"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat). Według aktu zgonu byłby to rok ok. 1833."
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Franciszek",
+     "opis": "ur. 1864, Romanów Kolonia, zm. 5 stycznia 1865 (3 miesiące)"
+    },
+    {
+     "imie": "Stanisław",
+     "opis": "ur. 12 października 1865, Romanów Kolonia, zm. 25 marca 1935, Urbanów",
+     "strona": "sabina-i-stanislaw"
+    },
+    {
+     "imie": "Józef",
+     "opis": "ur. 1867, Romanów Kolonia"
+    },
+    {
+     "imie": "Marianna",
+     "opis": "ur. 1869, Romanów Kolonia; mężowie: Kacper Wąsalski, Paweł Wikło"
+    },
+    {
+     "imie": "Józefa",
+     "opis": "ur. 1870, Romanów Kolonia"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Ślub i życie w Romanowie",
+     "lata": "1861–1870",
+     "historie": [
+      {
+       "tytul": "Katarzyna i Karol",
+       "elementy": [
+        {
+         "akapit": "Pobrali się 4 listopada 1861 roku w parafii Jedlińsk (akt nr 12, miejscowość Romanów Kolonia). Karol miał 27 lat, a Katarzyna 17. W Romanowie urodziło się pięcioro ich znanych dzieci."
+        },
+        {
+         "punkty": [
+          "Franciszek: urodzenie 1864, akt nr 67; zgon 1865, akt nr 2.",
+          "Stanisław: urodzenie 1865, akt nr 66.",
+          "Józef: urodzenie 1867, akt nr 23.",
+          "Marianna: urodzenie 1869, akt nr 59.",
+          "Józefa: urodzenie 1870, akt nr 83."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Córka Marianna",
+     "lata": "1893–1920",
+     "historie": [
+      {
+       "tytul": "Dwa małżeństwa Marianny",
+       "elementy": [
+        {
+         "akapit": "W 1893 roku Marianna wyszła w Jedlińsku za Kacpra Wąsalskiego (akt nr 18). Owdowiała i 9 maja 1920 roku, w wieku 50 lat, wyszła za 53-letniego Pawła Wikło, wdowca po Joannie z domu Mołonek (akt nr 9, Urbanów)."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Śmierć",
+     "lata": "1903 i 1909",
+     "historie": [
+      {
+       "tytul": "Ostatnie lata w Urbanowie",
+       "elementy": [
+        {
+         "akapit": "Karol zmarł w Urbanowie 7 października 1903 roku (akt nr 43). Katarzyna przeżyła go o ponad pięć lat i zmarła tam 15 lutego 1909 roku (akt nr 11)."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "urszula-i-jozef",
+   "pokolenie": 4,
+   "podtytul": "rodzice Sabiny Fijołek",
+   "ona": {
+    "imie": "Urszula",
+    "nazwisko": "Rybska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Fijołek"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Fijołek"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Sabina",
+     "opis": "ok. 1879–1914; po mężu Wójcik",
+     "strona": "sabina-i-stanislaw"
+    }
+   ],
+   "tresc": []
+  },
+  {
+   "id": "jozefa-i-adam",
+   "pokolenie": 4,
+   "podtytul": "rodzice Franciszki Dawidowskiej",
+   "ona": {
+    "imie": "Józefa",
+    "nazwisko": "Okleja",
+    "zm": "1905",
+    "zm_miejsce": "Olszowa Dąbrówka",
+    "ojciec": "Jan Okleja",
+    "matka": "Antonina z d. Czubak",
+    "rodzice": "antonina-i-jan",
+    "fakty": [
+     [
+      "Ślub",
+      "1888, Głowaczów"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Dawidowska"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Adam",
+    "nazwisko": "Dawidowski",
+    "ur": "przed 1871",
+    "ur_data": "prawdopodobnie przed 1871",
+    "ojciec": "Franciszek Dawidowski",
+    "matka": "Marianna z d. Kliszewicz",
+    "rodzice": "marianna-i-franciszek",
+    "fakty": [
+     [
+      "Ślub",
+      "1888, Głowaczów"
+     ]
+    ],
+    "uwaga": "Aktu urodzenia nie znaleziono w przeszukanych księgach."
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Franciszek",
+     "opis": "ur. 1889, Sułków, zm. 1893, Olszowa Dąbrówka (ok. 4 lat)"
+    },
+    {
+     "imie": "Stanisław",
+     "opis": "ur. 1891, Sułków, zm. 1893, Olszowa Dąbrówka (ok. 2 lat)"
+    },
+    {
+     "imie": "Adam",
+     "opis": "ur. 1893, Olszowa Dąbrówka"
+    },
+    {
+     "imie": "Rozalia",
+     "opis": "ur. 1895, Olszowa Dąbrówka"
+    },
+    {
+     "imie": "Helena",
+     "opis": "ur. 1898, Olszowa Dąbrówka, zm. 1905, Sułków (ok. 7 lat)"
+    },
+    {
+     "imie": "Józef",
+     "opis": "ur. 1901, Olszowa Dąbrówka"
+    },
+    {
+     "imie": "Franciszka",
+     "opis": "ur. 1903, Olszowa Dąbrówka",
+     "strona": "franciszka-dawidowska"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Rodzina w aktach",
+     "lata": "1888–1905",
+     "historie": [
+      {
+       "tytul": "Józefa i Adam",
+       "elementy": [
+        {
+         "akapit": "Pobrali się w Głowaczowie w 1888 roku (akt nr 52). Najpierw mieszkali w Sułkowie, a najpóźniej od 1893 roku w Olszowej Dąbrówce. Mieli siedmioro znanych dzieci."
+        },
+        {
+         "akapit": "W 1893 roku stracili dwóch synów, Franciszka i Stanisława. W 1905 roku zmarły córka Helena (akt nr 248) i Józefa (akt nr 254)."
+        },
+        {
+         "punkty": [
+          "Franciszek: urodzenie 1889, akt nr 212; zgon 1893, akt nr 136.",
+          "Stanisław: urodzenie 1891, akt nr 133; zgon 1893, akt nr 54.",
+          "Adam: urodzenie 1893, akt nr 209.",
+          "Rozalia: urodzenie 1895, akt nr 303.",
+          "Helena: urodzenie 1898, akt nr 124; zgon 1905, akt nr 248.",
+          "Józef: urodzenie 1901, akt nr 144.",
+          "Franciszka: urodzenie 1903, akt nr 268."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marianna-i-jan",
+   "pokolenie": 4.5,
+   "podtytul": "brat Adama Dawidowskiego z żoną",
+   "linia": "his",
+   "po": "jozefa-i-adam",
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Piątkowska",
+    "ojciec": "Piotr Piątkowski",
+    "matka": "Marianna z d. Romanowska",
+    "fakty": [
+     [
+      "Ślub",
+      "1899, Głowaczów"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Dawidowska"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Jan",
+    "nazwisko": "Dawidowski",
+    "ur": "1871",
+    "ur_miejsce": "Olszowa Dąbrówka",
+    "ojciec": "Franciszek Dawidowski",
+    "matka": "Marianna z d. Kliszewicz",
+    "rodzice": "marianna-i-franciszek",
+    "fakty": [
+     [
+      "Ślub",
+      "1899, Głowaczów"
+     ]
+    ]
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Antoni",
+     "opis": "ur. 1899"
+    },
+    {
+     "imie": "Helena",
+     "opis": "ur. 1902, zm. 1902"
+    },
+    {
+     "imie": "Józefa",
+     "opis": "ur. 1902, zm. 1902"
+    },
+    {
+     "imie": "Stanisław",
+     "opis": "ur. 1905"
+    },
+    {
+     "imie": "Władysław",
+     "opis": "ur. 1907, zm. 1908 (ok. 1 roku)"
+    },
+    {
+     "imie": "Julianna",
+     "opis": "ur. 1910"
+    },
+    {
+     "imie": "Józef Jan",
+     "opis": "ur. 1913"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Rodzina w aktach",
+     "lata": "1871–1913",
+     "historie": [
+      {
+       "tytul": "Marianna i Jan",
+       "elementy": [
+        {
+         "akapit": "Jan, brat Adama, urodził się w Olszowej Dąbrówce w 1871 roku (akt nr 208). W 1899 roku ożenił się w Głowaczowie z Marianną Piątkowską (akt nr 18). Siedmioro ich znanych dzieci urodziło się w Olszowej Dąbrówce."
+        },
+        {
+         "punkty": [
+          "Antoni: urodzenie 1899, akt nr 345.",
+          "Helena: urodzenie 1902, akt nr 137; zgon 1902, akt nr 105.",
+          "Józefa: urodzenie 1902, akt nr 138; zgon 1902, akt nr 103.",
+          "Stanisław: urodzenie 1905, akt nr 125.",
+          "Władysław: urodzenie 1907, akt nr 112; zgon 1908, akt nr 30.",
+          "Julianna: urodzenie 1910, akt nr 60.",
+          "Józef Jan: urodzenie 1913, akt nr 288."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "katarzyna-i-piotr",
+   "pokolenie": 5,
+   "podtytul": "rodzice Karola Wójcika",
+   "ona": {
+    "imie": "Katarzyna",
+    "nazwisko": "Niziołek",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Wójcik"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Piotr",
+    "nazwisko": "Wójcik"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Karol",
+     "opis": "ok. 1834–1903",
+     "strona": "katarzyna-i-karol"
+    }
+   ],
+   "tresc": []
+  },
+  {
+   "id": "helena-i-jozef",
+   "pokolenie": 5,
+   "podtytul": "rodzice Katarzyny Jadach",
+   "ona": {
+    "imie": "Helena",
+    "nazwisko": "Burzyńska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Jadach"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Józef",
+    "nazwisko": "Jadach"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Katarzyna",
+     "opis": "ok. 1844–1909; po mężu Wójcik",
+     "strona": "katarzyna-i-karol"
+    }
+   ],
+   "tresc": []
+  },
+  {
+   "id": "antonina-i-jan",
+   "pokolenie": 5,
+   "podtytul": "rodzice Józefy Okleja",
+   "ona": {
+    "imie": "Antonina",
+    "nazwisko": "Czubak",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Okleja"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Jan",
+    "nazwisko": "Okleja"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Józefa",
+     "opis": "zm. 1905; po mężu Dawidowska",
+     "strona": "jozefa-i-adam"
+    }
+   ],
+   "tresc": []
+  },
+  {
+   "id": "marianna-i-franciszek",
+   "pokolenie": 5,
+   "podtytul": "rodzice Adama Dawidowskiego",
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Kliszewicz",
+    "ur": "ok. 1839",
+    "zm": "1912",
+    "zm_data": "4 kwietnia 1912",
+    "zm_miejsce": "Olszowa Dąbrówka",
+    "ojciec": "Ignacy Kliszewicz",
+    "matka": "Zofia z d. Kędra",
+    "rodzice": "zofia-i-ignacy",
+    "fakty": [
+     [
+      "Wiek",
+      "73 lata"
+     ],
+     [
+      "Ślub",
+      "1861, Głowaczów"
+     ],
+     [
+      "Nazwisko po mężu",
+      "Dawidowska"
+     ]
+    ],
+    "uwaga": "Według starego stylu zmarła 22 marca. Rok urodzenia obliczony z wieku w akcie zgonu."
+   },
+   "on": {
+    "imie": "Franciszek",
+    "nazwisko": "Dawidowski",
+    "zm": "1881",
+    "zm_miejsce": "Olszowa Dąbrówka",
+    "ojciec": "Wojciech Dawidowski",
+    "matka": "Marianna",
+    "rodzice": "marianna-i-wojciech",
+    "fakty": [
+     [
+      "Ślub",
+      "1861, Głowaczów"
+     ]
+    ]
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Adam",
+     "opis": "ur. prawdopodobnie przed 1871; żona: Józefa Okleja",
+     "strona": "jozefa-i-adam"
+    },
+    {
+     "imie": "Jan",
+     "opis": "ur. 1871, Olszowa Dąbrówka; żona: Marianna Piątkowska",
+     "strona": "marianna-i-jan"
+    },
+    {
+     "imie": "Agnieszka",
+     "opis": "zm. 1872, Olszowa Dąbrówka, jako niemowlę"
+    },
+    {
+     "imie": "Andrzej",
+     "opis": "ur. 1873, Olszowa Dąbrówka"
+    },
+    {
+     "imie": "Michał",
+     "opis": "ur. 1876, Olszowa Dąbrówka"
+    },
+    {
+     "imie": "Ambroży",
+     "opis": "zm. 1883, Olszowa Dąbrówka"
+    },
+    {
+     "imie": "Józef",
+     "opis": "zm. 1906, Zieleniec; żona: Agnieszka Sumińska"
+    },
+    {
+     "imie": "Ewa",
+     "opis": "mężowie: Józef Cieślak, Walenty Rębiś"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Rodzina w aktach",
+     "lata": "1861–1912",
+     "historie": [
+      {
+       "tytul": "Marianna i Franciszek",
+       "elementy": [
+        {
+         "akapit": "Pobrali się w Głowaczowie w 1861 roku (akt nr 39). Znanych jest ośmioro ich dzieci. Franciszek zmarł w Olszowej Dąbrówce w 1881 roku (akt nr 30). Marianna przeżyła go o ponad 30 lat i zmarła tam jako wdowa w 1912 roku (akt nr 99)."
+        },
+        {
+         "punkty": [
+          "Jan: urodzenie 1871, akt nr 208.",
+          "Agnieszka: zgon 1872, akt nr 100.",
+          "Andrzej: urodzenie 1873, akt nr 253.",
+          "Michał: urodzenie 1876, akt nr 199.",
+          "Ambroży: zgon 1883, akt nr 77."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Małżeństwa dzieci",
+     "lata": "1895–1920",
+     "historie": [
+      {
+       "tytul": "Józef",
+       "elementy": [
+        {
+         "akapit": "W 1895 roku ożenił się w Głowaczowie z Agnieszką Sumińską, córką Andrzeja i Zofii z domu Pająk (akt nr 65). Zmarł w Zieleńcu w 1906 roku (akt nr 3)."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      },
+      {
+       "tytul": "Ewa",
+       "elementy": [
+        {
+         "akapit": "W 1903 roku urodziła w Olszowej Dąbrówce córkę Stanisławę (akt nr 141). W 1908 roku wyszła za Józefa Cieślaka (akt nr 10). Owdowiała i w 1920 roku wyszła za Walentego Rębisia (akt nr 67)."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Do sprawdzenia",
+     "historie": [
+      {
+       "tytul": "Ślub Agnieszki Dawidowskiej w 1906 roku",
+       "elementy": [
+        {
+         "akapit": "W 1906 roku Agnieszka Dawidowska wyszła za Franciszka Osieckiego, syna Władysława i Magdaleny Suchodolskiej (akt nr 55). W notatkach uznano ją za córkę Andrzeja, a na tej podstawie przypisano Andrzejowi żonę Zofię Pająk."
+        },
+        {
+         "akapit": "Andrzej miał wtedy jednak najwyżej 33 lata. Bardziej prawdopodobne, że to wdowa po jego bracie Józefie, Agnieszka z domu Sumińska: jej rodzice to właśnie Andrzej i Zofia Pająk, a Józef zmarł w tym samym roku (akt nr 3, więc raczej na początku roku). Rozstrzygnie to skan aktu nr 55, dlatego żona i córka Andrzeja nie są wpisane do drzewa."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marianna-i-wojciech",
+   "pokolenie": 6,
+   "podtytul": "rodzice Franciszka Dawidowskiego",
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "(nazwisko nieznane)",
+    "zm": "przed 1872",
+    "zm_data": "przed lutym 1872",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Dawidowska"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Wojciech",
+    "nazwisko": "Dawidowski",
+    "zm": "1872",
+    "zm_data": "2 lutego 1872",
+    "zm_miejsce": "Olszowa Dąbrówka"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Franciszek",
+     "opis": "zm. 1881, Olszowa Dąbrówka",
+     "strona": "marianna-i-franciszek"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1872",
+     "historie": [
+      {
+       "tytul": "Śmierć Wojciecha",
+       "elementy": [
+        {
+         "akapit": "Wojciech zmarł w Olszowej Dąbrówce 2 lutego 1872 roku jako wdowiec (akt nr 35). Jego żona Marianna zmarła wcześniej, daty nie ustalono."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zofia-i-ignacy",
+   "pokolenie": 6,
+   "podtytul": "rodzice Marianny Kliszewicz",
+   "ona": {
+    "imie": "Zofia",
+    "nazwisko": "Kędra",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Kliszewicz"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Ignacy",
+    "nazwisko": "Kliszewicz"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Marianna",
+     "opis": "ok. 1839–1912; po mężu Dawidowska",
+     "strona": "marianna-i-franciszek"
+    }
+   ],
+   "tresc": []
+  }
+ ]
+}

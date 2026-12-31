@@ -1,0 +1,323 @@
+{
+ "okolica": "Mazowsze",
+ "wybrane": "urbanow",
+ "min": 48,
+ "regiony": {
+  "jed": {
+   "n": "Okolice Jedlińska",
+   "k": "Jedlińsk",
+   "min": 12
+  },
+  "glo": {
+   "n": "Okolice Głowaczowa",
+   "k": "Głowaczów",
+   "min": 14
+  },
+  "mog": {
+   "n": "Mogielnica",
+   "k": "Mogielnica"
+  }
+ },
+ "miejsca": [
+  {
+   "id": "urbanow",
+   "n": "Urbanów",
+   "kod": "9G33H4FF+82",
+   "reg": "jed",
+   "s": "gmina Jedlińsk; w aktach parafia Jedlińsk",
+   "e": [
+    [
+     "Józef Wójcik",
+     "maria-i-jozef",
+     "urodzony w 1911"
+    ],
+    [
+     "Stanisław Wójcik",
+     "sabina-i-stanislaw",
+     "zmarł w 1935"
+    ],
+    [
+     "Sabina z d. Fijołek",
+     "sabina-i-stanislaw",
+     "zmarła w 1914"
+    ],
+    [
+     "Agnieszka z d. Stus",
+     "sabina-i-stanislaw",
+     "druga żona Stanisława, zmarła w 1922"
+    ],
+    [
+     "Jan Wójcik",
+     "sabina-i-stanislaw",
+     "urodzony w 1908, zabity w 1943",
+     "r"
+    ],
+    [
+     "Stanisław Marian Wójcik",
+     "sabina-i-stanislaw",
+     "urodzony w 1913, zmarł w 1915",
+     "r"
+    ],
+    [
+     "Karol Wójcik",
+     "katarzyna-i-karol",
+     "zmarł w 1903"
+    ],
+    [
+     "Katarzyna z d. Jadach",
+     "katarzyna-i-karol",
+     "zmarła w 1909"
+    ],
+    [
+     "Marianna Wójcik",
+     "katarzyna-i-karol",
+     "drugi ślub, z Pawłem Wikło, 1920",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "romanow",
+   "n": "Romanów",
+   "kod": "9G33H475+66",
+   "reg": "jed",
+   "s": "gmina Jedlińsk; w aktach także Romanów Kolonia",
+   "e": [
+    [
+     "Stanisław Wójcik",
+     "sabina-i-stanislaw",
+     "urodzony w 1865"
+    ],
+    [
+     "Sabina Fijołek i Stanisław Wójcik",
+     "sabina-i-stanislaw",
+     "miejscowość w akcie ślubu z 1900"
+    ],
+    [
+     "Jan Wójcik",
+     "sabina-i-stanislaw",
+     "zmarł w 1905 jako niemowlę",
+     "r"
+    ],
+    [
+     "Katarzyna Jadach i Karol Wójcik",
+     "katarzyna-i-karol",
+     "miejscowość w akcie ślubu z 1861"
+    ],
+    [
+     "Franciszek, Józef, Marianna i Józefa Wójcik",
+     "katarzyna-i-karol",
+     "urodzeni w latach 1864–1870",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "nowe-zawady",
+   "n": "Nowe Zawady",
+   "kod": "9G33H46J+6V",
+   "reg": "jed",
+   "s": "gmina Jedlińsk",
+   "e": [
+    [
+     "Stanisław Wójcik i Agnieszka z d. Stus",
+     "sabina-i-stanislaw",
+     "miejscowość w akcie ślubu z 1914"
+    ]
+   ]
+  },
+  {
+   "id": "jedlinsk",
+   "n": "Jedlińsk",
+   "kod": "9G33G488+RR",
+   "reg": "jed",
+   "s": "kościół parafialny",
+   "e": [
+    [
+     "Sabina Fijołek i Stanisław Wójcik",
+     "sabina-i-stanislaw",
+     "ślub 21 listopada 1900"
+    ],
+    [
+     "Katarzyna Jadach i Karol Wójcik",
+     "katarzyna-i-karol",
+     "ślub 4 listopada 1861"
+    ],
+    [
+     "Jan Wójcik i Eugenia Rosiak",
+     "sabina-i-stanislaw",
+     "ślub 24 listopada 1931",
+     "r"
+    ],
+    [
+     "Marianna Wójcik i Kacper Wąsalski",
+     "katarzyna-i-karol",
+     "ślub w 1893",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "olszowa-dabrowa",
+   "n": "Olszowa Dąbrowa",
+   "kod": "9G33H5XQ+2C",
+   "reg": "glo",
+   "s": "gmina Stromiec; w aktach Olszowa Dąbrówka, parafia Głowaczów",
+   "e": [
+    [
+     "Maria Życka",
+     "maria-i-jozef",
+     "stąd pochodziła"
+    ],
+    [
+     "Franciszka Dawidowska",
+     "franciszka-dawidowska",
+     "urodzona w 1903"
+    ],
+    [
+     "Józefa z d. Okleja",
+     "jozefa-i-adam",
+     "zmarła w 1905"
+    ],
+    [
+     "Adam, Rozalia, Helena i Józef Dawidowscy",
+     "jozefa-i-adam",
+     "urodzeni w latach 1893–1901",
+     "r"
+    ],
+    [
+     "Franciszek i Stanisław Dawidowscy",
+     "jozefa-i-adam",
+     "zmarli w 1893 jako dzieci",
+     "r"
+    ],
+    [
+     "Jan Dawidowski",
+     "marianna-i-jan",
+     "urodzony w 1871",
+     "r"
+    ],
+    [
+     "Dzieci Marianny i Jana Dawidowskich",
+     "marianna-i-jan",
+     "siedmioro, urodzone w latach 1899–1913",
+     "r"
+    ],
+    [
+     "Andrzej i Michał Dawidowscy",
+     "marianna-i-franciszek",
+     "urodzeni w 1873 i 1876",
+     "r"
+    ],
+    [
+     "Agnieszka i Ambroży Dawidowscy",
+     "marianna-i-franciszek",
+     "zmarli w 1872 i 1883",
+     "r"
+    ],
+    [
+     "Stanisława, córka Ewy Dawidowskiej",
+     "marianna-i-franciszek",
+     "urodzona w 1903",
+     "r"
+    ],
+    [
+     "Franciszek Dawidowski",
+     "marianna-i-franciszek",
+     "zmarł w 1881"
+    ],
+    [
+     "Marianna z d. Kliszewicz",
+     "marianna-i-franciszek",
+     "zmarła w 1912"
+    ],
+    [
+     "Wojciech Dawidowski",
+     "marianna-i-wojciech",
+     "zmarł w 1872"
+    ]
+   ]
+  },
+  {
+   "id": "sulkow",
+   "n": "Sułków",
+   "kod": "9G33J55V+86",
+   "reg": "glo",
+   "s": "gmina Stromiec; w aktach parafia Głowaczów",
+   "e": [
+    [
+     "Franciszek i Stanisław Dawidowscy",
+     "jozefa-i-adam",
+     "urodzeni w 1889 i 1891",
+     "r"
+    ],
+    [
+     "Helena Dawidowska",
+     "jozefa-i-adam",
+     "zmarła w 1905",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "zieleniec",
+   "n": "Zieleniec",
+   "kod": "9G33H6QC+8Q",
+   "reg": "glo",
+   "s": "gmina Głowaczów",
+   "e": [
+    [
+     "Józef Dawidowski",
+     "marianna-i-franciszek",
+     "zmarł w 1906",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "glowaczow",
+   "n": "Głowaczów",
+   "kod": "9G33J8C9+CH",
+   "reg": "glo",
+   "s": "kościół parafialny",
+   "e": [
+    [
+     "Józefa Okleja i Adam Dawidowski",
+     "jozefa-i-adam",
+     "ślub w 1888"
+    ],
+    [
+     "Marianna Kliszewicz i Franciszek Dawidowski",
+     "marianna-i-franciszek",
+     "ślub w 1861"
+    ],
+    [
+     "Marianna Piątkowska i Jan Dawidowski",
+     "marianna-i-jan",
+     "ślub w 1899",
+     "r"
+    ],
+    [
+     "Józef Dawidowski i Agnieszka Sumińska",
+     "marianna-i-franciszek",
+     "ślub w 1895",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "mogielnica",
+   "n": "Mogielnica",
+   "kod": "9G32MPQF+V6",
+   "reg": "mog",
+   "s": "powiat grójecki",
+   "e": [
+    [
+     "Kazimierz Herman",
+     "jozefa-i-kazimierz",
+     "stąd pochodził"
+    ]
+   ]
+  }
+ ]
+}
