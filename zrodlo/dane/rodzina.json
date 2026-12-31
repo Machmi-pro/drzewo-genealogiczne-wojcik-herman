@@ -41,6 +41,16 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "marianna-i-franciszek-1861": {
+   "jezyk": "polski",
+   "oryginal": [
+    "39. Olszowa Dąbrówka. Franciszek Dawidoski z Maryanną Klesiewicz.",
+    "Działo się w Głowaczowie dnia jedenastego Listopada tysiąc ośmset sześćdziesiątego pierwszego roku o godzinie dwunastej w południe. Wiadomo czyniemy że w przytomności świadków Wincentego Kochanowskiego lat piędziesiąt i Wawrzeńca Cwiek lat dwadzieścia dziewięć mających włościan z Olszowej Dąbrówki na dniu dzisiejszym zawarte zostało Religijne Małżeństwo między Franciszkiem Dawidoskiem Kawalerem lat dwadzieścia cztery mającym Synem Wojciecha i Maryanny urodzonym i zamieszkałym w Olszowej Dąbrówce a Maryanną Klesiewicz Panną lat dwadzieścia trzy mającą córką Jgnacego i Zofii Klesiewiczów urodzoną w Cecylówce a zamieszkałą w Olszowej Dąbrówce Parafii tutejszej.",
+    "Małżeństwo to poprzedziły trzy zapowiedzie Ludowi zgromadzonemu w dniach niedzielnych ogłoszone dwudziestego i dwudziestego siódmego Października i trzeciego Listopada roku bieżącego. Tamowanie Małżeństwa nie zaszło umowy przedślubnej nie zawarto. Akt ten stawającym pisać nieumiejącym odczytawszy podpisaliśmy.",
+    "X. [podpis nieczytelny]"
+   ],
+   "uwaga": "Odczyt ze skanu, z zachowaną pisownią oryginału. Najmniej pewne są nazwiska świadków."
+  },
   "wojciech-dawidowski-1872": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -133,7 +143,7 @@
     "Akt ten obecnym, niepiśmiennym, został przeczytany, a następnie przez nas podpisany.",
     "Ks. Ew. Pik[…], urzędnik stanu cywilnego."
    ],
-   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Niepewne jest nazwisko świadka Mycka, a nazwiska księdza w podpisie nie udało się odczytać w całości. Nazwisko matki Adama, Plesiewicz, jest w akcie wyraźne, ale różni się od aktu jej zgonu, w którym zapisano Kliszewicz."
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Niepewne jest nazwisko świadka Mycka, a nazwiska księdza w podpisie nie udało się odczytać w całości. Nazwisko matki Adama, Plesiewicz, jest w akcie wyraźne, ale różni się od aktu jej ślubu z 1861 roku (Klesiewicz) i aktu zgonu z 1912 roku (Kliszewicz)."
   },
   "franciszka-dawidowska-1903": {
    "jezyk": "rosyjski",
@@ -1206,7 +1216,7 @@
    "on": {
     "imie": "Adam",
     "nazwisko": "Dawidowski",
-    "ur": "ok. 1861",
+    "ur": "ok. 1862",
     "ur_miejsce": "Olszowa Dąbrówka",
     "ojciec": "Franciszek Dawidowski",
     "matka": "Marianna z d. Kliszewicz",
@@ -1217,7 +1227,7 @@
       "28 listopada 1888, Głowaczów"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat). Według aktu urodzenia córki Franciszki z 1903 roku byłby to rok ok. 1863. Aktu urodzenia Adama nie znaleziono w przeszukanych księgach."
+    "uwaga": "Rok urodzenia przybliżony: rodzice pobrali się w listopadzie 1861 roku, a wiek w aktach z 1888 i 1903 roku daje lata ok. 1861–1863. Aktu urodzenia Adama nie znaleziono w przeszukanych księgach."
    },
    "lista_dzieci": [
     {
@@ -2167,7 +2177,8 @@
    "ona": {
     "imie": "Marianna",
     "nazwisko": "Kliszewicz",
-    "ur": "ok. 1839",
+    "ur": "ok. 1838",
+    "ur_miejsce": "Cecylówka",
     "zm": "1912",
     "zm_data": "4 kwietnia 1912",
     "zm_miejsce": "Olszowa Dąbrówka",
@@ -2181,18 +2192,20 @@
      ],
      [
       "Ślub",
-      "1861, Głowaczów"
+      "11 listopada 1861, Głowaczów"
      ],
      [
       "Nazwisko po mężu",
       "Dawidowska"
      ]
     ],
-    "uwaga": "Według starego stylu zmarła 22 marca. Rok urodzenia obliczony z wieku w akcie zgonu."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (23 lata). Według starego stylu zmarła 22 marca. Nazwisko rodowe w aktach: Klesiewicz (1861), Plesiewicz (1888), Kliszewicz (1912)."
    },
    "on": {
     "imie": "Franciszek",
     "nazwisko": "Dawidowski",
+    "ur": "ok. 1837",
+    "ur_miejsce": "Olszowa Dąbrówka",
     "zm": "1881",
     "zm_miejsce": "Olszowa Dąbrówka",
     "ojciec": "Wojciech Dawidowski",
@@ -2201,14 +2214,15 @@
     "fakty": [
      [
       "Ślub",
-      "1861, Głowaczów"
+      "11 listopada 1861, Głowaczów"
      ]
-    ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (24 lata)."
    },
    "lista_dzieci": [
     {
      "imie": "Adam",
-     "opis": "ur. ok. 1861, Olszowa Dąbrówka; żona: Józefa Okleja",
+     "opis": "ur. ok. 1862, Olszowa Dąbrówka; żona: Józefa Okleja",
      "strona": "jozefa-i-adam"
     },
     {
@@ -2243,6 +2257,38 @@
    ],
    "tresc": [
     {
+     "tytul": "Ślub",
+     "lata": "11 listopada 1861",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Marianny i Franciszka",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/marianna-i-franciszek-akt-slubu-1861.jpg",
+          "podpis": "Akt ślubu Marianny i Franciszka, w języku polskim",
+          "zrodlo": "Parafia Głowaczów, akt nr 39/1861. Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/0eee575f6eda08311a7684775edc27a3c9426c660793efd8e4c08284827637fe",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Marianna i Franciszek pobrali się w Głowaczowie 11 listopada 1861 roku w południe. Franciszek miał 24 lata, był kawalerem, a urodził się i mieszkał w Olszowej Dąbrówce. Był synem Wojciecha i Marianny."
+        },
+        {
+         "akapit": "Marianna miała 23 lata. Urodziła się w Cecylówce, a mieszkała w Olszowej Dąbrówce. Jej rodzicami byli Ignacy i Zofia. Nazwisko rodziny zapisano w tym akcie jako Klesiewicz."
+        },
+        {
+         "akapit": "Zapowiedzi ogłoszono w trzy niedziele: 20 i 27 października oraz 3 listopada. Świadkami byli włościanie z Olszowej Dąbrówki: Wincenty Kochanowski, lat 50, i Wawrzyniec Ćwiek, lat 29."
+        },
+        {
+         "akt": "marianna-i-franciszek-1861"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "tytul": "Rodzina w aktach",
      "lata": "1861–1912",
      "historie": [
@@ -2250,7 +2296,7 @@
        "tytul": "Marianna i Franciszek",
        "elementy": [
         {
-         "akapit": "Pobrali się w Głowaczowie w 1861 roku (akt nr 39). Znanych jest ośmioro ich dzieci. Franciszek zmarł w Olszowej Dąbrówce w 1881 roku (akt nr 30). Marianna przeżyła go o ponad 30 lat i zmarła tam jako wdowa w 1912 roku (akt nr 99)."
+         "akapit": "Znanych jest ośmioro ich dzieci. Franciszek zmarł w Olszowej Dąbrówce w 1881 roku (akt nr 30). Marianna przeżyła go o ponad 30 lat i zmarła tam jako wdowa w 1912 roku (akt nr 99)."
         },
         {
          "punkty": [
@@ -2373,7 +2419,7 @@
    "lista_dzieci": [
     {
      "imie": "Franciszek",
-     "opis": "zm. 1881, Olszowa Dąbrówka",
+     "opis": "ur. ok. 1837, zm. 1881, Olszowa Dąbrówka; żona: Marianna Kliszewicz",
      "strona": "marianna-i-franciszek"
     }
    ],
@@ -2430,25 +2476,28 @@
    "lista_dzieci": [
     {
      "imie": "Marianna",
-     "opis": "ok. 1839–1912; po mężu Dawidowska",
+     "opis": "ur. ok. 1838, Cecylówka, zm. 1912, Olszowa Dąbrówka; mąż: Franciszek Dawidowski",
      "strona": "marianna-i-franciszek"
     }
    ],
    "tresc": [
     {
      "tytul": "Zapisy w księgach",
-     "lata": "1912",
+     "lata": "1861–1912",
      "historie": [
       {
-       "tytul": "Akt zgonu córki",
+       "tytul": "Akta córki",
        "elementy": [
         {
-         "akapit": "Ignacy i Zofia są wymienieni jako rodzice w akcie zgonu córki Marianny z 1912 roku. Nazwisko Zofii zapisano tam po polsku „z Kędrów”."
+         "akapit": "Ignacy i Zofia są wymienieni jako rodzice w akcie ślubu córki Marianny z 1861 roku i w akcie jej zgonu z 1912 roku. Marianna urodziła się około 1838 roku w Cecylówce."
+        },
+        {
+         "akapit": "W akcie z 1861 roku nosili nazwisko Klesiewicz, a w akcie z 1912 roku Kliszewicz. Nazwisko rodowe Zofii zapisano w 1912 roku po polsku „z Kędrów”."
         },
         {
          "przypis": {
           "etykieta": "Źródło:",
-          "tekst": "Parafia Głowaczów, akt zgonu nr 99/1912"
+          "tekst": "Parafia Głowaczów, akt ślubu nr 39/1861 i akt zgonu nr 99/1912"
          }
         }
        ]
