@@ -40,6 +40,22 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "urszula-fijolek-1913": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "№ 78. Романовъ. Уршуля Фіолекъ.",
+    "Состоялось въ Едлинскѣ, девятаго, двадцать второго декабря, тысяча девятьсотъ тринадцатаго года въ девять часовъ утра. Явились: Янъ Колонтай, пятидесяти четырехъ лѣтъ, и Янъ Рудецкій, тридцати двухъ лѣтъ отъ роду, обои крестьяне деревни Романовъ, и объявили что шестого, девятнадцатаго декабря тысяча девятьсотъ тринадцатаго года, въ два часа по полуночи умерла въ деревнѣ Романовъ Уршуля Фіолекъ, Urszula Fijołek, вдова семидесяти пяти лѣтъ отъ роду, дочь неизвѣстныхъ родителей, жительствующая въ деревнѣ Романовъ и приписанная къ книгамъ постояннаго народонаселенія въ гминѣ Едлинскъ.",
+    "По наочномъ удостовѣреніи о кончинѣ Уршули Фіолекъ, Актъ сей объявляющимъ свидѣтелямъ прочитанъ, а по неграмотности ихъ Нами только подписанъ.",
+    "Кс. Б. Тарчинскій Ч. Г. С."
+   ],
+   "przeklad": [
+    "Nr 78. Romanów. Urszula Fijołek.",
+    "Działo się w Jedlińsku dziewiątego/dwudziestego drugiego grudnia tysiąc dziewięćset trzynastego roku o dziewiątej rano. Stawili się Jan Kołłątaj, lat pięćdziesiąt cztery, i Jan Rudecki, lat trzydzieści dwa, obaj włościanie ze wsi Romanów, i oświadczyli, że szóstego/dziewiętnastego grudnia tysiąc dziewięćset trzynastego roku o drugiej w nocy zmarła we wsi Romanów Urszula Fijołek, wdowa, lat siedemdziesiąt pięć, córka nieznanych rodziców, zamieszkała we wsi Romanów i wpisana do ksiąg ludności stałej w gminie Jedlińsk.",
+    "Po naocznym przekonaniu się o zgonie Urszuli Fijołek akt ten został oświadczającym świadkom przeczytany, a z powodu ich niepiśmienności podpisany tylko przez nas.",
+    "Ks. B. Tarczyński, urzędnik stanu cywilnego."
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Niepewne jest nazwisko księdza w podpisie."
+  },
   "jozef-fijolek-1899": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -815,15 +831,20 @@
     "imie": "Urszula",
     "nazwisko": "Rybska",
     "ur": "ok. 1842",
-    "zm": "po 1899",
-    "zm_data": "po październiku 1899",
+    "zm": "1913",
+    "zm_data": "19 grudnia 1913",
+    "zm_miejsce": "Romanów",
     "fakty": [
+     [
+      "Wiek",
+      "75 lat (według aktu zgonu)"
+     ],
      [
       "Nazwisko po mężu",
       "Fijołek"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (23 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (38 lat) daje rok ok. 1843."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (23 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (38 lat) daje rok ok. 1843, a akt zgonu ok. 1838."
    },
    "on": {
     "imie": "Józef",
@@ -1018,8 +1039,8 @@
      ]
     },
     {
-     "tytul": "Śmierć Józefa",
-     "lata": "25 października 1899",
+     "tytul": "Śmierć",
+     "lata": "1899 i 1913",
      "historie": [
       {
        "tytul": "Akt zgonu Józefa",
@@ -1040,6 +1061,28 @@
         },
         {
          "akt": "jozef-fijolek-1899"
+        }
+       ]
+      },
+      {
+       "tytul": "Akt zgonu Urszuli",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/urszula-fijolek-akt-zgonu-1913.jpg",
+          "podpis": "Akt zgonu Urszuli Fijołek, w języku rosyjskim",
+          "zrodlo": "Parafia Jedlińsk, akt nr 78/1913. Metryki, genealodzy.pl",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Urszula przeżyła męża o 14 lat. Zmarła w Romanowie 19 grudnia 1913 roku o drugiej w nocy, jako wdowa. W akcie zapisano, że miała 75 lat i że jej rodzice są nieznani."
+        },
+        {
+         "akapit": "Zgon zgłosili trzy dni później w Jedlińsku włościanie z Romanowa: Jan Kołłątaj, lat 54, najpewniej jej zięć, i Jan Rudecki, lat 32. Niecałe trzy tygodnie po Urszuli, 8 stycznia 1914 roku, zmarła jej córka Sabina."
+        },
+        {
+         "akt": "urszula-fijolek-1913"
         }
        ]
       }
