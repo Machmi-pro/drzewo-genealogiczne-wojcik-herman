@@ -16,6 +16,10 @@
   "mog": {
    "n": "Mogielnica",
    "k": "Mogielnica"
+  },
+  "prz": {
+   "n": "Suków",
+   "k": "Suków"
   }
  },
  "miejsca": [
@@ -135,6 +139,34 @@
      "Antoni i Marianna Burzyńscy",
      "marianna-i-antoni",
      "mieszkali tu w 1841"
+    ]
+   ]
+  },
+  {
+   "id": "sukow",
+   "n": "Suków",
+   "kod": "9G32FWVF+H8",
+   "reg": "prz",
+   "s": "gmina Przytyk; w aktach parafia Jankowice",
+   "e": [
+    [
+     "Karol Wójcik",
+     "katarzyna-i-karol",
+     "urodzony ok. 1834"
+    ]
+   ]
+  },
+  {
+   "id": "zdzary",
+   "n": "Stare Żdżary",
+   "kod": "9G33G3X2+6H",
+   "reg": "jed",
+   "s": "gmina Stara Błotnica; w akcie Zdzar, parafia Błotnica",
+   "e": [
+    [
+     "Karol Wójcik",
+     "katarzyna-i-karol",
+     "parobek w 1861"
     ]
    ]
   },
@@ -334,6 +366,12 @@
      "Antonina Czubak i Jan Okleja",
      "antonina-i-jan",
      "ślub w 1864"
+    ],
+    [
+     "Józef Wójcik i Petronela Jaroszek",
+     "katarzyna-i-karol",
+     "ślub w 1895",
+     "r"
     ]
    ]
   },
