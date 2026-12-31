@@ -17,6 +17,7 @@
   "4": "Pokolenie 4",
   "5": "Pokolenie 5",
   "6": "Pokolenie 6",
+  "7": "Pokolenie 7",
   "4.5": "Rodzeństwo pokolenia 4"
  },
  "akty": {
@@ -221,7 +222,7 @@
        "tytul": "Rodzina Teresy",
        "elementy": [
         {
-         "akapit": "Przodkowie Teresy ze strony ojca, Wójcikowie, mieszkali w Romanowie i Urbanowie w parafii Jedlińsk. Najstarsi znani to Piotr Wójcik i Katarzyna z domu Niziołek, pradziadkowie jej ojca Józefa. Ich syn Karol urodził się w Sukowie koło Przytyka i po ślubie w 1861 roku zamieszkał w Romanowie. Matka Teresy, Maria Życka, pochodziła z Olszowej Dąbrowy w parafii Głowaczów."
+         "akapit": "Przodkowie Teresy ze strony ojca, Wójcikowie, mieszkali w Romanowie i Urbanowie w parafii Jedlińsk. Najstarsi znani to Piotr Wójcik i Katarzyna z domu Niziołek, pradziadkowie jej ojca Józefa. Ich syn Karol urodził się w Sukowie koło Przytyka i po ślubie w 1861 roku zamieszkał w Romanowie. Najdalej sięga linia Fijołków, przodków babci Józefa: do Ignacego i Kunegundy Fiałkiewiczów, których syna ochrzczono w Jedlińsku w 1764 roku. Matka Teresy, Maria Życka, pochodziła z Olszowej Dąbrowy w parafii Głowaczów."
         }
        ]
       },
@@ -830,26 +831,36 @@
    "ona": {
     "imie": "Urszula",
     "nazwisko": "Rybska",
-    "ur": "ok. 1842",
+    "ur": "ok. 1839",
+    "ur_miejsce": "Jankowice",
     "zm": "1913",
     "zm_data": "19 grudnia 1913",
     "zm_miejsce": "Romanów",
+    "ojciec": "Andrzej Rybski",
+    "matka": "Sabina z d. Janeczek",
+    "rodzice": "sabina-i-andrzej",
     "fakty": [
      [
       "Wiek",
       "75 lat (według aktu zgonu)"
      ],
      [
+      "Ślub",
+      "28 stycznia 1863, Jedlińsk"
+     ],
+     [
       "Nazwisko po mężu",
       "Fijołek"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (23 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (38 lat) daje rok ok. 1843, a akt zgonu ok. 1838."
+    "uwaga": "Rok i miejsce urodzenia, data ślubu i rodzice według drzewa MyHeritage. Wiek w aktach daje lata od ok. 1838 (akt zgonu) do ok. 1843."
    },
    "on": {
     "imie": "Józef",
     "nazwisko": "Fijołek",
-    "ur": "ok. 1822",
+    "ur": "1823",
+    "ur_data": "16 lutego 1823",
+    "ur_miejsce": "Jedlanka",
     "zm": "1899",
     "zm_data": "25 października 1899",
     "zm_miejsce": "Romanów",
@@ -862,6 +873,14 @@
       "81 lat (według aktu zgonu)"
      ],
      [
+      "Ślub (pierwszy)",
+      "15 listopada 1841, z Marianną z d. Walczak"
+     ],
+     [
+      "Ślub (drugi)",
+      "28 stycznia 1863, Jedlińsk"
+     ],
+     [
       "Mieszkał",
       "Romanów"
      ],
@@ -870,12 +889,12 @@
       "włościanin, kolonista (1865)"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (43 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (58 lat) daje rok ok. 1823, a akt zgonu ok. 1818."
+    "uwaga": "Data i miejsce urodzenia oraz daty ślubów według drzewa MyHeritage. Rok 1823 zgadza się z wiekiem w aktach urodzenia dzieci z 1865 i 1881 roku. Według aktu zgonu byłby to rok ok. 1818."
    },
    "lista_dzieci": [
     {
      "imie": "Kazimiera",
-     "opis": "ur. prawdopodobnie przed 1865; mąż: Wojciech Gryz"
+     "opis": "ur. 1864; mąż: Wojciech Gryz"
     },
     {
      "imie": "Lucyna Magdalena",
@@ -924,6 +943,58 @@
     }
    ],
    "tresc": [
+    {
+     "tytul": "Dwa małżeństwa Józefa",
+     "lata": "1841–1863",
+     "historie": [
+      {
+       "tytul": "Marianna Walczak",
+       "elementy": [
+        {
+         "akapit": "Pierwszą żoną Józefa była Marianna Walczak, urodzona 14 lutego 1823 roku w Jedlance, córka Pawła i Franciszki z domu Sikorskiej. Pobrali się w Jedlińsku 15 listopada 1841 roku. Oboje mieli po 18 lat."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Drzewo użytkownika MyHeritage, bez skanów aktów"
+         }
+        },
+        {
+         "akapit": "Znanych jest czworo ich dzieci. Walenty, Stanisław i Anna zmarli w latach 1855–1860, a Ludwika dożyła 1924 roku."
+        },
+        {
+         "punkty": [
+          "Ludwika: urodzona w 1851 roku (według MyHeritage), po mężu Bińkowska; zgon 1924, Nowe Zawady, akt nr 1.",
+          "Walenty: urodzenie 1854, akt nr 10; zgon 1855, akt nr 68.",
+          "Stanisław: urodzenie 1858, akt nr 57; zgon 1859, akt nr 13.",
+          "Anna: zgon 1860, akt nr 39."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      },
+      {
+       "tytul": "Urszula Rybska",
+       "elementy": [
+        {
+         "akapit": "28 stycznia 1863 roku Józef ożenił się w Jedlińsku z Urszulą Rybską z Jankowic, córką Andrzeja i Sabiny z domu Janeczek. Pierwsze dziecko urodziło się w 1864 roku. W MyHeritage ma na imię Katarzyna, a w indeksie ślubu z 1882 roku Kazimiera."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Drzewo użytkownika MyHeritage, bez skanów aktów"
+         }
+        }
+       ]
+      }
+     ]
+    },
     {
      "tytul": "Rodzina w Romanowie",
      "lata": "1865–1881",
@@ -1401,7 +1472,20 @@
    "ona": {
     "imie": "Magdalena",
     "nazwisko": "Chełmińska",
+    "ur": "1802",
+    "ur_miejsce": "Jedlanka",
+    "ojciec": "Marcin Chełmiński",
+    "matka": "Ludwika z d. Bogusz",
+    "rodzice": "ludwika-i-marcin",
     "fakty": [
+     [
+      "Chrzest",
+      "24 maja 1802, Jedlińsk"
+     ],
+     [
+      "Ślub",
+      "18 listopada 1821, Jedlińsk"
+     ],
      [
       "Nazwisko po mężu",
       "Fijołek"
@@ -1410,20 +1494,48 @@
    },
    "on": {
     "imie": "Jan",
-    "nazwisko": "Fijołek"
+    "nazwisko": "Fijołek",
+    "ur": "1799",
+    "ur_miejsce": "Gutów",
+    "ojciec": "Andrzej Fiałkiewicz",
+    "matka": "Katarzyna z d. Michalczak",
+    "rodzice": "katarzyna-i-andrzej",
+    "fakty": [
+     [
+      "Ślub",
+      "18 listopada 1821, Jedlińsk"
+     ]
+    ]
    },
    "lista_dzieci": [
     {
      "imie": "Józef",
-     "opis": "ok. 1822–1899; żona: Urszula Rybska",
+     "opis": "ur. 16 lutego 1823, Jedlanka, zm. 25 października 1899, Romanów",
      "strona": "urszula-i-jozef"
     }
    ],
    "tresc": [
     {
-     "tytul": "Zapisy w księgach",
-     "lata": "1899",
+     "tytul": "Rodzina w Jedlance",
+     "lata": "1821–1823",
      "historie": [
+      {
+       "tytul": "Magdalena i Jan",
+       "elementy": [
+        {
+         "akapit": "Jan urodził się w 1799 roku w Gutowie, a Magdalena w 1802 roku w Jedlance. Pobrali się w Jedlińsku 18 listopada 1821 roku. Ich syn Józef urodził się w Jedlance w lutym 1823 roku."
+        },
+        {
+         "akapit": "Ojciec Jana nosił nazwisko Fiałkiewicz. Jan i jego potomkowie występują już jako Fijołkowie."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Drzewo użytkownika MyHeritage, bez skanów aktów"
+         }
+        }
+       ]
+      },
       {
        "tytul": "Akt zgonu syna",
        "elementy": [
@@ -1434,6 +1546,211 @@
          "przypis": {
           "etykieta": "Źródło:",
           "tekst": "Parafia Jedlińsk, akt zgonu nr 70/1899"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sabina-i-andrzej",
+   "pokolenie": 5,
+   "podtytul": "rodzice Urszuli Rybskiej",
+   "ona": {
+    "imie": "Sabina",
+    "nazwisko": "Janeczek",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Rybska"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Andrzej",
+    "nazwisko": "Rybski"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Urszula",
+     "opis": "ur. ok. 1839, Jankowice, zm. 19 grudnia 1913, Romanów; mąż: Józef Fijołek",
+     "strona": "urszula-i-jozef"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Rodzina w Jankowicach",
+     "lata": "ok. 1839",
+     "historie": [
+      {
+       "tytul": "Sabina i Andrzej",
+       "elementy": [
+        {
+         "akapit": "Andrzej i Sabina to rodzice Urszuli, urodzonej w Jankowicach około 1839 roku. Imię babci nosiła później córka Urszuli, Sabina Fijołek, po mężu Wójcik."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Drzewo użytkownika MyHeritage, bez skanów aktów"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ludwika-i-marcin",
+   "pokolenie": 6,
+   "podtytul": "rodzice Magdaleny Chełmińskiej",
+   "ona": {
+    "imie": "Ludwika",
+    "nazwisko": "Bogusz",
+    "ur": "1784",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Chełmińska"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Marcin",
+    "nazwisko": "Chełmiński",
+    "ur": "1773"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Magdalena",
+     "opis": "ur. 1802, Jedlanka; mąż: Jan Fijołek",
+     "strona": "magdalena-i-jan"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Rodzina w Jedlance",
+     "lata": "1802",
+     "historie": [
+      {
+       "tytul": "Ludwika i Marcin",
+       "elementy": [
+        {
+         "akapit": "Marcin urodził się w 1773 roku, a Ludwika w 1784. Ich córka Magdalena przyszła na świat w Jedlance i została ochrzczona w Jedlińsku 24 maja 1802 roku."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Drzewo użytkownika MyHeritage, bez skanów aktów"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "katarzyna-i-andrzej",
+   "pokolenie": 6,
+   "podtytul": "rodzice Jana Fijołka",
+   "ona": {
+    "imie": "Katarzyna",
+    "nazwisko": "Michalczak",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Fiałkiewicz"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Andrzej",
+    "nazwisko": "Fiałkiewicz",
+    "ur": "1764",
+    "ur_miejsce": "Jedlińsk",
+    "ojciec": "Ignacy Fiałkiewicz",
+    "matka": "Kunegunda",
+    "rodzice": "kunegunda-i-ignacy",
+    "fakty": [
+     [
+      "Chrzest",
+      "30 listopada 1764, Jedlińsk"
+     ]
+    ]
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Jan",
+     "opis": "ur. 1799, Gutów; żona: Magdalena Chełmińska",
+     "strona": "magdalena-i-jan"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Rodzina w Gutowie",
+     "lata": "1764–1799",
+     "historie": [
+      {
+       "tytul": "Katarzyna i Andrzej",
+       "elementy": [
+        {
+         "akapit": "Andrzej urodził się w Jedlińsku i tam został ochrzczony 30 listopada 1764 roku. Jego syn Jan urodził się w 1799 roku w Gutowie i używał już nazwiska Fijołek."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Drzewo użytkownika MyHeritage, bez skanów aktów"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kunegunda-i-ignacy",
+   "pokolenie": 7,
+   "podtytul": "rodzice Andrzeja Fiałkiewicza",
+   "ona": {
+    "imie": "Kunegunda",
+    "nazwisko": "(nazwisko nieznane)",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Fiałkiewicz"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Ignacy",
+    "nazwisko": "Fiałkiewicz"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Andrzej",
+     "opis": "ur. 1764, Jedlińsk; żona: Katarzyna Michalczak",
+     "strona": "katarzyna-i-andrzej"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Rodzina w Jedlińsku",
+     "lata": "1764",
+     "historie": [
+      {
+       "tytul": "Kunegunda i Ignacy",
+       "elementy": [
+        {
+         "akapit": "Ignacy i Kunegunda to najstarsi znani przodkowie w całym drzewie. Ich syn Andrzej został ochrzczony w Jedlińsku 30 listopada 1764 roku."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Drzewo użytkownika MyHeritage, bez skanów aktów"
          }
         }
        ]
