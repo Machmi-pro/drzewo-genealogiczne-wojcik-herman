@@ -40,6 +40,24 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "jan-fijolek-1881": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "№ 103. Романовъ Колонія. Фіялекъ Янъ (Fijołek Jan).",
+    "Состоялось въ Едлинскѣ, тридцатаго октября (одинадцатаго ноября) тысяча восемьсотъ восемьдесятъ перваго года, въ десять часовъ по полуночи. Явился лично: Іосифъ Фіялекъ (Józef Fijołek), колониста съ Романова, пятидесяти восьми лѣтъ отъ роду, въ присутствіи Іосифа Скочка, сорока восьми лѣтъ, и Кароля Михальскаго, семидесяти восьми лѣтъ отъ роду, служителей Едлинскаго Костёла, и предъявилъ Намъ младенца мужескаго пола, объявляя что онъ родился въ колоніи Романовѣ, двадцать пятаго октября (шестаго ноября) текущаго года, въ девять часовъ вечера, отъ законной его жены Уршули съ Рыбскихъ (Urszuli z Rybskich), тридцати восьми лѣтъ отъ роду.",
+    "Младенцу этому при Святомъ Крещеніи, совершенномъ сего числа Ксендзомъ Іоанномъ Клёчковскимъ, дано имя: Янъ (Jan), а воспріемниками его были: Станиславъ Радлинскій и Анна Фіялкѣвичъ.",
+    "Актъ сей объявляющему и свидѣтелямъ прочитанъ, и Нами только подписанъ, потому что присутствующіе писать неумѣютъ.",
+    "Настоятель Едлинскаго Прихода, Кс. Іоаннъ Клёчковскій."
+   ],
+   "przeklad": [
+    "Nr 103. Romanów Kolonia. Fijołek Jan.",
+    "Działo się w Jedlińsku trzydziestego października (jedenastego listopada) tysiąc osiemset osiemdziesiątego pierwszego roku o dziesiątej rano. Stawił się osobiście Józef Fijołek, kolonista z Romanowa, lat pięćdziesiąt osiem, w obecności Józefa Skoczka, lat czterdzieści osiem, i Karola Michalskiego, lat siedemdziesiąt osiem, służących kościoła w Jedlińsku, i okazał nam dziecko płci męskiej, oświadczając, że urodziło się ono w kolonii Romanów dwudziestego piątego października (szóstego listopada) bieżącego roku o dziewiątej wieczorem z jego prawowitej żony Urszuli z Rybskich, lat trzydzieści osiem.",
+    "Dziecku temu na chrzcie świętym, udzielonym tego dnia przez księdza Jana Kloczkowskiego, nadano imię Jan, a jego rodzicami chrzestnymi byli Stanisław Radliński i Anna Fijałkiewicz.",
+    "Akt ten został oświadczającemu i świadkom przeczytany, a podpisany tylko przez nas, ponieważ obecni nie umieją pisać.",
+    "Proboszcz parafii Jedlińsk, ks. Jan Kloczkowski."
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwiska chrzestnych i świadków są zapisane tylko po rosyjsku, więc polska pisownia jest przypuszczalna."
+  },
   "lucyna-fijolek-1865": {
    "jezyk": "polski",
    "oryginal": [
@@ -48,7 +66,7 @@
     "Dziecięciu temu na chrzcie świętym, w dniu dzisiejszym, przez Księdza Pawła Pawłowskiego, Wikaryusza Jedlińskiego odbytym, nadane zostały Imiona Lucyna, Magdalena, a rodzicami jego chrzestnymi byli: Paweł Fijałkowski i Lucyna Trzcińska Dziedzica Dóbr Jedlińskich.",
     "Akt ten oświadczającemu i świadkom pisać nieumiejącym przeczytany, podpisaliśmy. X. Jan Kloczkowski Proboszcz Jedliński, Utrzymujący Akta Stanu Cywilnego."
    ],
-   "uwaga": "Odczyt ze skanu, z zachowaną pisownią oryginału. Najmniej pewne są nazwiska obu księży."
+   "uwaga": "Odczyt ze skanu, z zachowaną pisownią oryginału. Najmniej pewne jest nazwisko wikariusza."
   },
   "jozefa-i-adam-1888": {
    "jezyk": "rosyjski",
@@ -805,7 +823,7 @@
       "Fijołek"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (23 lata w 1865 roku)."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (23 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (38 lat) daje rok ok. 1843."
    },
    "on": {
     "imie": "Józef",
@@ -821,7 +839,7 @@
       "włościanin, kolonista (1865)"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (43 lata w 1865 roku)."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (43 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (58 lat) daje rok ok. 1823."
    },
    "lista_dzieci": [
     {
@@ -859,7 +877,7 @@
     },
     {
      "imie": "Jan",
-     "opis": "ur. 1881, Romanów Kolonia"
+     "opis": "ur. 6 listopada 1881, Romanów Kolonia"
     },
     {
      "imie": "Józefa",
@@ -877,7 +895,7 @@
    "tresc": [
     {
      "tytul": "Rodzina w Romanowie",
-     "lata": "1865",
+     "lata": "1865–1881",
      "historie": [
       {
        "tytul": "Akt urodzenia Lucyny Magdaleny",
@@ -902,6 +920,28 @@
         },
         {
          "akt": "lucyna-fijolek-1865"
+        }
+       ]
+      },
+      {
+       "tytul": "Akt urodzenia Jana",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/jan-fijolek-akt-urodzenia-1881.jpg",
+          "podpis": "Akt urodzenia Jana Fijołka, w języku rosyjskim",
+          "zrodlo": "Parafia Jedlińsk, akt nr 103/1881. FamilySearch",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Jan, młodszy brat Sabiny, urodził się w kolonii Romanów 6 listopada 1881 roku o dziewiątej wieczorem. Józef miał wtedy 58 lat, a Urszula 38. Także ten akt nie podaje imion ich rodziców."
+        },
+        {
+         "akapit": "Chłopca ochrzcił 11 listopada w Jedlińsku proboszcz, ksiądz Jan Kloczkowski. Rodzicami chrzestnymi byli Stanisław Radliński i Anna Fijałkiewicz, a świadkami dwaj służący kościoła w Jedlińsku: Józef Skoczek, lat 48, i Karol Michalski, lat 78."
+        },
+        {
+         "akt": "jan-fijolek-1881"
         }
        ]
       }
