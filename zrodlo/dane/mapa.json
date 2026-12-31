@@ -393,7 +393,12 @@
     [
      "Adam Dawidowski",
      "jozefa-i-adam",
-     "urodzony ok. 1861"
+     "urodzony ok. 1862"
+    ],
+    [
+     "Franciszek Dawidowski",
+     "marianna-i-franciszek",
+     "urodzony ok. 1837"
     ],
     [
      "Józefa z d. Okleja",
@@ -547,6 +552,25 @@
    ]
   },
   {
+   "id": "cecylowka",
+   "n": "Cecylówka",
+   "kod": "9G33M64P+CH",
+   "reg": "glo",
+   "s": "prawdopodobnie Cecylówka Głowaczowska, gmina i parafia Głowaczów",
+   "e": [
+    [
+     "Marianna Kliszewicz",
+     "marianna-i-franciszek",
+     "urodzona ok. 1838"
+    ],
+    [
+     "Zofia i Ignacy Kliszewiczowie",
+     "zofia-i-ignacy",
+     "tu urodziła się ich córka ok. 1838"
+    ]
+   ]
+  },
+  {
    "id": "zieleniec",
    "n": "Zieleniec",
    "kod": "9G33H6QC+8Q",
@@ -581,7 +605,7 @@
     [
      "Marianna Kliszewicz i Franciszek Dawidowski",
      "marianna-i-franciszek",
-     "ślub w 1861"
+     "ślub 11 listopada 1861"
     ],
     [
      "Marianna Piątkowska i Jan Dawidowski",
