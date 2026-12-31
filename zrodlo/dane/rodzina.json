@@ -40,6 +40,24 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "jozef-wojcik-1911": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "№ 114. Urbanów. Józef Wójcik.",
+    "Состоялось въ Едлинскѣ, шестого девятнадцатаго ноября, тысяча девятьсотъ одинадцатаго года, въ одинъ часъ по полудни. Явился лично: Станиславъ Вуйцикъ, Stanisław Wójcik, крестьянинъ деревни Урбановъ, сорока шести лѣтъ отъ роду, въ присутствіи Піотра Буржинскаго, пятидесяти лѣтъ и Яна Гурки, сорока лѣтъ отъ роду, обоихъ крестьянъ деревни Урбановъ, и предъявилъ намъ младенца мужескаго пола, объявляя, что онъ родился въ деревнѣ Урбановъ двадцать девятаго октября одинадцатаго ноября, тысяча девятьсотъ одинадцатаго года, въ шесть часовъ вечера отъ законной его жены Сабины урожденной Фіолекъ, Sabiny z Fijołków, тридцати одного года отъ роду.",
+    "Младенцу этому при святомъ крещеніи совершенномъ сего числа ксендзомъ Юльяномъ Сливинскимъ Администраторомъ Прихода Едлинскъ, дано имя: Юзефъ, Józef, а воспріемниками его были: Янъ Колонтай и Хелена Грызекъ.",
+    "Актъ сей объявляющему и свидѣтелямъ прочитанъ, а по неграмотности ихъ Нами только подписанъ.",
+    "Кс. Ю. Сливинскій Чи. Гра. Со."
+   ],
+   "przeklad": [
+    "Nr 114. Urbanów. Józef Wójcik.",
+    "Działo się w Jedlińsku szóstego/dziewiętnastego listopada tysiąc dziewięćset jedenastego roku o pierwszej po południu. Stawił się osobiście Stanisław Wójcik, włościanin ze wsi Urbanów, lat czterdzieści sześć, w obecności Piotra Burzyńskiego, lat pięćdziesiąt, i Jana Górki, lat czterdzieści, obu włościan ze wsi Urbanów, i okazał nam dziecko płci męskiej, oświadczając, że urodziło się ono we wsi Urbanów dwudziestego dziewiątego października/jedenastego listopada tysiąc dziewięćset jedenastego roku o szóstej wieczorem z jego prawowitej żony Sabiny z domu Fijołek, lat trzydzieści jeden.",
+    "Dziecku temu na chrzcie świętym, udzielonym tego dnia przez księdza Juliana Śliwińskiego, administratora parafii Jedlińsk, nadano imię Józef, a jego rodzicami chrzestnymi byli Jan Kołłątaj i Helena Gryzek.",
+    "Akt ten został oświadczającemu i świadkom przeczytany, a z powodu ich niepiśmienności podpisany tylko przez nas.",
+    "Ks. J. Śliwiński, urzędnik stanu cywilnego."
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwiska chrzestnych są zapisane tylko po rosyjsku, więc polska pisownia (Kołłątaj, Gryzek) jest przypuszczalna."
+  },
   "marianna-dawidowska-1912": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -70,7 +88,7 @@
     "Po naocznym przekonaniu się o zgonie Katarzyny Wójcik akt ten został oświadczającym i świadkom przeczytany, a z powodu ich niepiśmienności podpisany tylko przez nas.",
     "Ks. J. Śliwiński, urzędnik stanu cywilnego."
    ],
-   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Najmniej pewny jest podpis: inicjał i nazwisko księdza."
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Podpisał ksiądz Julian Śliwiński, znany z imienia z aktu nr 114 z 1911 roku."
   }
  },
  "pary": [
@@ -152,10 +170,18 @@
     "imie": "Józef",
     "nazwisko": "Wójcik",
     "ur": "1911",
+    "ur_data": "11 listopada 1911",
     "ur_miejsce": "Urbanów",
     "ojciec": "Stanisław Wójcik",
     "matka": "Sabina z d. Fijołek",
-    "rodzice": "sabina-i-stanislaw"
+    "rodzice": "sabina-i-stanislaw",
+    "fakty": [
+     [
+      "Chrzest",
+      "19 listopada 1911, Jedlińsk"
+     ]
+    ],
+    "uwaga": "Według starego stylu urodzony 29 października, ochrzczony 6 listopada."
    },
    "lista_dzieci": [
     {
@@ -166,21 +192,31 @@
    ],
    "tresc": [
     {
-     "tytul": "Zapisy w księgach",
-     "lata": "1911",
+     "tytul": "Dzieciństwo Józefa",
+     "lata": "1911–1915",
      "historie": [
       {
-       "tytul": "Urodzenie Józefa",
+       "tytul": "Akt urodzenia Józefa",
        "elementy": [
         {
-         "akapit": "Józef urodził się w Urbanowie w 1911 roku. Jego urodzenie zapisano w parafii Jedlińsk pod numerem 114. W styczniu 1914 roku zmarła jego matka Sabina, a w marcu 1915 roku młodszy brat Stanisław Marian."
+         "zdjecie": {
+          "plik": "skany/jozef-wojcik-akt-urodzenia-1911.jpg",
+          "podpis": "Akt urodzenia Józefa Wójcika, w języku rosyjskim",
+          "zrodlo": "Parafia Jedlińsk, akt nr 114/1911. Metryki, genealodzy.pl",
+          "szeroko": true
+         }
         },
         {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
+         "akapit": "Józef urodził się w Urbanowie 11 listopada 1911 roku o szóstej wieczorem. Jego ojciec Stanisław, rolnik z Urbanowa, miał 46 lat, a matka Sabina 31."
+        },
+        {
+         "akapit": "Ochrzcił go 19 listopada w Jedlińsku ksiądz Julian Śliwiński, administrator parafii. Rodzicami chrzestnymi byli Jan Kołłątaj i Helena Gryzek, a świadkami Piotr Burzyński, lat 50, i Jan Górka, lat 40, obaj z Urbanowa."
+        },
+        {
+         "akt": "jozef-wojcik-1911"
+        },
+        {
+         "akapit": "Józef miał dwa lata, gdy w styczniu 1914 roku zmarła jego matka, i trzy, gdy w marcu 1915 roku zmarł młodszy brat Stanisław Marian."
         }
        ]
       }
@@ -293,7 +329,7 @@
     },
     {
      "imie": "Józef",
-     "opis": "ur. 1911, Urbanów",
+     "opis": "ur. 11 listopada 1911, Urbanów",
      "strona": "maria-i-jozef"
     },
     {
@@ -382,7 +418,7 @@
        "elementy": [
         {
          "punkty": [
-          "Wiek Stanisława: według daty urodzenia z 1865 roku miał przy pierwszym ślubie 35 lat (w akcie 30), a przy drugim 48 (w akcie 40).",
+          "Wiek Stanisława: według daty urodzenia z 1865 roku miał przy pierwszym ślubie 35 lat (w akcie 30), a przy drugim 48 (w akcie 40). Rok 1865 potwierdza akt urodzenia syna Józefa z 1911 roku, w którym Stanisław ma 46 lat.",
           "Wiek syna Jana: według daty urodzenia miał w chwili śmierci 34 lata, w akcie zgonu zapisano 36.",
           "Pierwszy syn Jan: nie znaleziono aktu urodzenia, data jest obliczona z wieku w akcie zgonu nr 61 z 1905 roku.",
           "Parafia: indeksy podają dla Urbanowa Jedlińsk, a notatki rodzinne Bierwce."
