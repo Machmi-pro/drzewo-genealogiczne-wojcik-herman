@@ -40,6 +40,22 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "marianna-dawidowska-1912": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "99. Olszowa Dąbrówka. Maryanna z Kliszewiczów, Dawidowska.",
+    "Состоялось въ Гловачовѣ, марта двадцать четвертаго (апрѣля шестого) дня, тысяча девятьсотъ двѣнадцатаго года, въ два часа по полудни. Явились Щепанъ Сулковски двадцати восьми лѣтъ и Францишекъ Піонтковски сорока четырехъ лѣтъ отъ роду, жители деревни Ольшова-домбрувка, и объявили, что въ деревнѣ Ольшова-домбрувка, марта двадцать второго (апрѣля четвертаго) дня текущаго года въ шесть часовъ утра, умерла Маріанна Давидовска урожденная Клишевичъ (Maryanna z Kliszewiczów, Dawidowska) семидесяти трехъ лѣтъ отъ роду, крестьянка, дочь Игнацего и Зофіи урожденной Кендра (Ignacego i Zofij z Kędrów) законныхъ супруговъ Клишевичовъ, вдова по Францишку Давидовскимъ.",
+    "По наочномъ удостовѣреніи о кончинѣ Маріанны Давидовской, актъ сей по прочтеніи нами подписанъ, присутствующіе при ономъ неграмотные.",
+    "Кс. [podpis nieczytelny]"
+   ],
+   "przeklad": [
+    "99. Olszowa Dąbrówka. Marianna z Kliszewiczów Dawidowska.",
+    "Działo się w Głowaczowie dwudziestego czwartego marca (szóstego kwietnia) tysiąc dziewięćset dwunastego roku o drugiej po południu. Stawili się Szczepan Sułkowski, lat dwadzieścia osiem, i Franciszek Piątkowski, lat czterdzieści cztery, mieszkańcy wsi Olszowa Dąbrówka, i oświadczyli, że we wsi Olszowa Dąbrówka dwudziestego drugiego marca (czwartego kwietnia) bieżącego roku o szóstej rano zmarła Marianna Dawidowska z domu Kliszewicz, lat siedemdziesiąt trzy, włościanka, córka Ignacego i Zofii z domu Kędra, prawowitych małżonków Kliszewiczów, wdowa po Franciszku Dawidowskim.",
+    "Po naocznym przekonaniu się o zgonie Marianny Dawidowskiej akt ten po odczytaniu został przez nas podpisany, obecni przy nim są niepiśmienni.",
+    "Ks. [podpis nieczytelny]"
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl."
+  },
   "katarzyna-1909": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -1374,7 +1390,7 @@
       "Dawidowska"
      ]
     ],
-    "uwaga": "W indeksie ślubu syna Adama: Plesiewicz. Według starego stylu zmarła 22 marca. Rok urodzenia obliczony z wieku w akcie zgonu."
+    "uwaga": "Według starego stylu zmarła 22 marca. Rok urodzenia obliczony z wieku w akcie zgonu."
    },
    "on": {
     "imie": "Franciszek",
@@ -1495,13 +1511,41 @@
      ]
     },
     {
+     "tytul": "Śmierć Marianny",
+     "lata": "4 kwietnia 1912",
+     "historie": [
+      {
+       "tytul": "Akt zgonu Marianny",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/marianna-dawidowska-akt-zgonu-1912.jpg",
+          "podpis": "Akt zgonu Marianny Dawidowskiej, w języku rosyjskim",
+          "zrodlo": "Parafia Głowaczów, akt nr 99/1912. Metryki, genealodzy.pl",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Marianna zmarła w Olszowej Dąbrówce 4 kwietnia 1912 roku o szóstej rano. Miała 73 lata i była wdową po Franciszku. Akt potwierdza jej nazwisko rodowe Kliszewicz oraz rodziców: Ignacego i Zofię z domu Kędra."
+        },
+        {
+         "akapit": "Zgon zgłosili dwa dni później w Głowaczowie mieszkańcy Olszowej Dąbrówki: Szczepan Sułkowski, lat 28, i Franciszek Piątkowski, lat 44."
+        },
+        {
+         "akt": "marianna-dawidowska-1912"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "tytul": "Do sprawdzenia",
      "historie": [
       {
        "tytul": "Nazwisko rodowe Marianny",
        "elementy": [
         {
-         "akapit": "W indeksie ślubu syna Adama z 1888 roku (akt nr 52) matka pana młodego nosi nazwisko Plesiewicz, a nie Kliszewicz. To może być inny zapis tego samego nazwiska albo błąd odczytu. Rozstrzygnie to skan aktu."
+         "akapit": "W indeksie ślubu syna Adama z 1888 roku (akt nr 52) matka pana młodego nosi nazwisko Plesiewicz. Akt zgonu z 1912 roku podaje wyraźnie, po rosyjsku i po polsku, „z Kliszewiczów”, więc Plesiewicz to najpewniej błąd zapisu lub odczytu. Skan aktu ślubu pokaże, który z nich."
         }
        ]
       },
@@ -1599,7 +1643,28 @@
      "strona": "marianna-i-franciszek"
     }
    ],
-   "tresc": []
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1912",
+     "historie": [
+      {
+       "tytul": "Akt zgonu córki",
+       "elementy": [
+        {
+         "akapit": "Ignacy i Zofia są wymienieni jako rodzice w akcie zgonu córki Marianny z 1912 roku. Nazwisko Zofii zapisano tam po polsku „z Kędrów”."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia Głowaczów, akt zgonu nr 99/1912"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "antonina-i-kazimierz",
