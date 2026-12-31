@@ -40,6 +40,22 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "jozef-fijolek-1899": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "№ 70. Romanów. Fijołek Józef.",
+    "Состоялось въ Едлинскѣ пятнадцатаго, двадцать седмаго октября тысяча восемьсотъ девяносто девятаго года въ восемь часовъ утра. Явились лично: Станиславъ Фіолекъ, тридцати лѣтъ, и Янъ Колонтай, тридцати семи лѣтъ отъ роду, крестьяне изъ Романова, и объявили, что въ Романовѣ тринадцатаго, двадцать пятаго октября текущаго года въ два часа утра умеръ Юзефъ Фіолекъ, Józef Fijołek, сынъ Яна и Магдалены изъ Хелминскихъ супруговъ Фіолковъ, восьмидесяти одинъ лѣтъ отъ роду, оставивъ послѣ себя жену Уршулю изъ Рыбскихъ Фіолекъ.",
+    "По наочномъ удостовѣреніи о кончинѣ Юзефа Фіолекъ, Актъ сей присутствующимъ прочитанъ, по неграмотности ихъ Нами подписанъ.",
+    "Кс. Ф. Солярскій, Ад. Ед. при. […]"
+   ],
+   "przeklad": [
+    "Nr 70. Romanów. Fijołek Józef.",
+    "Działo się w Jedlińsku piętnastego/dwudziestego siódmego października tysiąc osiemset dziewięćdziesiątego dziewiątego roku o ósmej rano. Stawili się osobiście Stanisław Fijołek, lat trzydzieści, i Jan Kołłątaj, lat trzydzieści siedem, włościanie z Romanowa, i oświadczyli, że w Romanowie trzynastego/dwudziestego piątego października bieżącego roku o drugiej w nocy zmarł Józef Fijołek, syn Jana i Magdaleny z Chełmińskich, małżonków Fijołków, lat osiemdziesiąt jeden, pozostawiwszy po sobie żonę Urszulę z Rybskich Fijołek.",
+    "Po naocznym przekonaniu się o zgonie Józefa Fijołka akt ten został obecnym przeczytany i, z powodu ich niepiśmienności, podpisany przez nas.",
+    "Ks. F. Solarski, administrator parafii Jedlińsk."
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwisko rodowe matki i nazwisko księdza są zapisane tylko po rosyjsku, więc polska pisownia (Chełmińska, Solarski) jest przypuszczalna."
+  },
   "jan-fijolek-1881": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -799,6 +815,8 @@
     "imie": "Urszula",
     "nazwisko": "Rybska",
     "ur": "ok. 1842",
+    "zm": "po 1899",
+    "zm_data": "po październiku 1899",
     "fakty": [
      [
       "Nazwisko po mężu",
@@ -811,7 +829,17 @@
     "imie": "Józef",
     "nazwisko": "Fijołek",
     "ur": "ok. 1822",
+    "zm": "1899",
+    "zm_data": "25 października 1899",
+    "zm_miejsce": "Romanów",
+    "ojciec": "Jan Fijołek",
+    "matka": "Magdalena z d. Chełmińska",
+    "rodzice": "magdalena-i-jan",
     "fakty": [
+     [
+      "Wiek",
+      "81 lat (według aktu zgonu)"
+     ],
      [
       "Mieszkał",
       "Romanów"
@@ -821,7 +849,7 @@
       "włościanin, kolonista (1865)"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (43 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (58 lat) daje rok ok. 1823."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (43 lata w 1865 roku). Akt urodzenia syna Jana z 1881 roku (58 lat) daje rok ok. 1823, a akt zgonu ok. 1818."
    },
    "lista_dzieci": [
     {
@@ -835,6 +863,10 @@
     {
      "imie": "Scholastyka",
      "opis": "ur. 1867, Romanów Kolonia; mąż: Piotr Burzyński"
+    },
+    {
+     "imie": "Stanisław",
+     "opis": "ur. ok. 1869, zm. 1905, Urbanów; żona: Marianna Ofiara"
     },
     {
      "imie": "Franciszek",
@@ -868,10 +900,6 @@
     {
      "imie": "Anna",
      "opis": "ur. 1887, Romanów Kolonia; drugi mąż: Władysław Malinowski"
-    },
-    {
-     "imie": "Stanisław",
-     "opis": "zm. 1905, Urbanów; żona: Marianna Ofiara"
     }
    ],
    "tresc": [
@@ -892,7 +920,7 @@
          }
         },
         {
-         "akapit": "Lucyna Magdalena, starsza siostra Sabiny, urodziła się w Romanowie 28 października 1865 roku o północy. Jej ojciec Józef był kolonistą z Romanowa i miał 43 lata, a matka Urszula z domu Rybska 23. Akt nie podaje imion ich rodziców."
+         "akapit": "Lucyna Magdalena, starsza siostra Sabiny, urodziła się w Romanowie 28 października 1865 roku o północy. Jej ojciec Józef był kolonistą z Romanowa i miał 43 lata, a matka Urszula z domu Rybska 23."
         },
         {
          "akapit": "Dziewczynkę ochrzcił 8 listopada w Jedlińsku wikariusz, ksiądz Paweł Pawłowski. Rodzicami chrzestnymi byli Paweł Fijałkowski i Lucyna Trzcińska, dziedziczka dóbr jedlińskich, której imię dostało dziecko. Świadkami byli koloniści z Romanowa: Roch Bińkowski, lat 50, i Maciej Kołłątaj, lat 40."
@@ -917,7 +945,7 @@
          }
         },
         {
-         "akapit": "Jan, młodszy brat Sabiny, urodził się w kolonii Romanów 6 listopada 1881 roku o dziewiątej wieczorem. Józef miał wtedy 58 lat, a Urszula 38. Także ten akt nie podaje imion ich rodziców."
+         "akapit": "Jan, młodszy brat Sabiny, urodził się w kolonii Romanów 6 listopada 1881 roku o dziewiątej wieczorem. Józef miał wtedy 58 lat, a Urszula 38."
         },
         {
          "akapit": "Chłopca ochrzcił 11 listopada w Jedlińsku proboszcz, ksiądz Jan Kloczkowski. Rodzicami chrzestnymi byli Stanisław Radliński i Anna Fijałkiewicz, a świadkami dwaj służący kościoła w Jedlińsku: Józef Skoczek, lat 48, i Karol Michalski, lat 78."
@@ -984,6 +1012,34 @@
           "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
           "url": "https://geneteka.genealodzy.pl/"
          }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Śmierć Józefa",
+     "lata": "25 października 1899",
+     "historie": [
+      {
+       "tytul": "Akt zgonu Józefa",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/jozef-fijolek-akt-zgonu-1899.jpg",
+          "podpis": "Akt zgonu Józefa Fijołka, w języku rosyjskim",
+          "zrodlo": "Parafia Jedlińsk, akt nr 70/1899. Metryki, genealodzy.pl",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Józef zmarł w Romanowie 25 października 1899 roku o drugiej w nocy. Zostawił żonę Urszulę. W akcie zapisano, że miał 81 lat i był synem Jana i Magdaleny z domu Chełmińskiej."
+        },
+        {
+         "akapit": "Zgon zgłosili dwa dni później w Jedlińsku Stanisław Fijołek, lat 30, i Jan Kołłątaj, lat 37, włościanie z Romanowa. To najpewniej syn i zięć Józefa, choć akt nie podaje pokrewieństwa."
+        },
+        {
+         "akt": "jozef-fijolek-1899"
         }
        ]
       }
@@ -1287,6 +1343,54 @@
           "etykieta": "Źródło:",
           "tekst": "Parafia Jedlińsk, akt ślubu nr 12/1861. Szukaj w Archiwach",
           "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/57b04fb3ffdd9ed250201abaf74e7294a905e87b8119b4cfa4e52d18e5df35da"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magdalena-i-jan",
+   "pokolenie": 5,
+   "podtytul": "rodzice Józefa Fijołka",
+   "ona": {
+    "imie": "Magdalena",
+    "nazwisko": "Chełmińska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Fijołek"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Jan",
+    "nazwisko": "Fijołek"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Józef",
+     "opis": "ok. 1822–1899; żona: Urszula Rybska",
+     "strona": "urszula-i-jozef"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1899",
+     "historie": [
+      {
+       "tytul": "Akt zgonu syna",
+       "elementy": [
+        {
+         "akapit": "Jan i Magdalena są wymienieni jako rodzice w akcie zgonu syna Józefa z 1899 roku. Nazwisko Magdaleny zapisano tam tylko po rosyjsku: „изъ Хелминскихъ”, czyli z Chełmińskich."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Parafia Jedlińsk, akt zgonu nr 70/1899"
          }
         }
        ]
