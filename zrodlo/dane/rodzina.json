@@ -40,6 +40,16 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "lucyna-fijolek-1865": {
+   "jezyk": "polski",
+   "oryginal": [
+    "Nr 73. Romanów Kolonia.",
+    "Fijołkowna Lucyna Magdalena. Działo się w mieście Jedlińsku, dnia osmego Listopada, tysiąc ośmset sześćdziesiątego piątego roku, o godzinie pierwszéj po południu. Stawił się Jozef Fijołek, włościanin Kolonista z wsi Romanowa, lat czterdzieści trzy mający, w obecności Rocha Bińkowskiego, lat piędziesiąt, i Macieja Kołątaja, lat czterdzieści mających, włościan Kolonistow z wsi Romanowa, i okazał nam dziecię płci żeńskiej, oświadczając, iż takowe urodzone jest we wsi Romanowie na dniu dwódziestym osmym Października, bieżącego roku, o godzinie dwónastej w północ, z jego małżónki Urszuli z Rybskich, lat dwadzieścia trzy mającéj.",
+    "Dziecięciu temu na chrzcie świętym, w dniu dzisiejszym, przez Księdza Pawła Pawłowskiego, Wikaryusza Jedlińskiego odbytym, nadane zostały Imiona Lucyna, Magdalena, a rodzicami jego chrzestnymi byli: Paweł Fijałkowski i Lucyna Trzcińska Dziedzica Dóbr Jedlińskich.",
+    "Akt ten oświadczającemu i świadkom pisać nieumiejącym przeczytany, podpisaliśmy. X. Jan Kloczkowski Proboszcz Jedliński, Utrzymujący Akta Stanu Cywilnego."
+   ],
+   "uwaga": "Odczyt ze skanu, z zachowaną pisownią oryginału. Najmniej pewne są nazwiska obu księży."
+  },
   "jozefa-i-adam-1888": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -92,7 +102,7 @@
     "Akt ten został oświadczającemu i świadkom przeczytany, a z powodu ich niepiśmienności podpisany tylko przez nas.",
     "Ks. J. Śliwiński, urzędnik stanu cywilnego."
    ],
-   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwiska chrzestnych są zapisane tylko po rosyjsku, więc polska pisownia (Kołłątaj, Gryzek) jest przypuszczalna."
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwiska chrzestnych są zapisane tylko po rosyjsku, więc polska pisownia jest przypuszczalna. Nazwisko Kołłątaj potwierdzają inne akty rodziny z Romanowa, a Gryzek pozostaje niepewne."
   },
   "marianna-dawidowska-1912": {
    "jezyk": "rosyjski",
@@ -247,6 +257,9 @@
         },
         {
          "akapit": "Ochrzcił go 19 listopada w Jedlińsku ksiądz Julian Śliwiński, administrator parafii. Rodzicami chrzestnymi byli Jan Kołłątaj i Helena Gryzek, a świadkami Piotr Burzyński, lat 50, i Jan Górka, lat 40, obaj z Urbanowa."
+        },
+        {
+         "akapit": "Dwaj z nich to prawdopodobnie wujowie Józefa, mężowie sióstr Sabiny: Jan Kołłątaj ożenił się w 1886 roku z Lucyną Magdaleną, a Piotr Burzyński w 1884 roku ze Scholastyką. Sam akt nie podaje pokrewieństwa."
         },
         {
          "akt": "jozef-wojcik-1911"
@@ -785,25 +798,192 @@
    "ona": {
     "imie": "Urszula",
     "nazwisko": "Rybska",
+    "ur": "ok. 1842",
     "fakty": [
      [
       "Nazwisko po mężu",
       "Fijołek"
      ]
-    ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (23 lata w 1865 roku)."
    },
    "on": {
     "imie": "Józef",
-    "nazwisko": "Fijołek"
+    "nazwisko": "Fijołek",
+    "ur": "ok. 1822",
+    "fakty": [
+     [
+      "Mieszkał",
+      "Romanów"
+     ],
+     [
+      "Zawód",
+      "włościanin, kolonista (1865)"
+     ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Lucyny Magdaleny (43 lata w 1865 roku)."
    },
    "lista_dzieci": [
+    {
+     "imie": "Kazimiera",
+     "opis": "ur. prawdopodobnie przed 1865; mąż: Wojciech Gryz"
+    },
+    {
+     "imie": "Lucyna Magdalena",
+     "opis": "ur. 28 października 1865, Romanów, zm. 1937, Romanów; mąż: Jan Kołłątaj"
+    },
+    {
+     "imie": "Scholastyka",
+     "opis": "ur. 1867, Romanów Kolonia; mąż: Piotr Burzyński"
+    },
+    {
+     "imie": "Franciszek",
+     "opis": "ur. 1870, zm. 1871, Romanów Kolonia"
+    },
+    {
+     "imie": "Ludwika",
+     "opis": "ur. 1872, Romanów Kolonia; mąż: Wojciech Buzur"
+    },
+    {
+     "imie": "Franciszek",
+     "opis": "ur. 1874, Romanów Kolonia, zm. 1899, Romanów (ok. 25 lat)"
+    },
+    {
+     "imie": "Marianna",
+     "opis": "ur. 1876, Romanów Kolonia, zm. 1900, Romanów; po mężu Kołłątaj"
+    },
     {
      "imie": "Sabina",
      "opis": "ok. 1879–1914; po mężu Wójcik",
      "strona": "sabina-i-stanislaw"
+    },
+    {
+     "imie": "Jan",
+     "opis": "ur. 1881, Romanów Kolonia"
+    },
+    {
+     "imie": "Józefa",
+     "opis": "ur. 1883, Romanów Kolonia, zm. 1920, Nowe Zawady; mężowie: Michał Mika, Stanisław Kwiatkowski"
+    },
+    {
+     "imie": "Anna",
+     "opis": "ur. 1887, Romanów Kolonia; drugi mąż: Władysław Malinowski"
+    },
+    {
+     "imie": "Stanisław",
+     "opis": "zm. 1905, Urbanów; żona: Marianna Ofiara"
     }
    ],
-   "tresc": []
+   "tresc": [
+    {
+     "tytul": "Rodzina w Romanowie",
+     "lata": "1865",
+     "historie": [
+      {
+       "tytul": "Akt urodzenia Lucyny Magdaleny",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/lucyna-magdalena-fijolek-akt-urodzenia-1865.jpg",
+          "podpis": "Akt urodzenia Lucyny Magdaleny Fijołek, w języku polskim",
+          "zrodlo": "Parafia Jedlińsk, akt nr 73/1865. Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/92eba24e4ab091cf56a31ff952025466b25b11aba8ebccecb758b56efae4cbe9",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Lucyna Magdalena, starsza siostra Sabiny, urodziła się w Romanowie 28 października 1865 roku o północy. Jej ojciec Józef był kolonistą z Romanowa i miał 43 lata, a matka Urszula z domu Rybska 23. Akt nie podaje imion ich rodziców."
+        },
+        {
+         "akapit": "Dziewczynkę ochrzcił 8 listopada w Jedlińsku wikariusz, ksiądz Paweł Pawłowski. Rodzicami chrzestnymi byli Paweł Fijałkowski i Lucyna Trzcińska, dziedziczka dóbr jedlińskich, której imię dostało dziecko. Świadkami byli koloniści z Romanowa: Roch Bińkowski, lat 50, i Maciej Kołłątaj, lat 40."
+        },
+        {
+         "akapit": "Ponad 20 lat później, w 1886 roku, Lucyna Magdalena wyszła za Jana Kołłątaja, syna Macieja i Józefy. Jej teściem został więc najpewniej ten sam Maciej, który był świadkiem przy jej chrzcie."
+        },
+        {
+         "akt": "lucyna-fijolek-1865"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Dzieci w aktach",
+     "lata": "1865–1937",
+     "historie": [
+      {
+       "tytul": "Dwanaścioro dzieci",
+       "elementy": [
+        {
+         "akapit": "Urszula i Józef mieli dwanaścioro znanych dzieci. Aktów urodzenia Kazimiery, Sabiny i Stanisława nie ma w indeksach."
+        },
+        {
+         "punkty": [
+          "Kazimiera: ślub 1882, akt nr 15.",
+          "Lucyna Magdalena: urodzenie 1865, akt nr 73; ślub 1886, akt nr 16; zgon 1937, akt nr 21.",
+          "Scholastyka: urodzenie 1867, akt nr 16; ślub 1884, akt nr 9.",
+          "Franciszek: urodzenie 1870, akt nr 79; zgon 1871, akt nr 3.",
+          "Ludwika: urodzenie 1872, akt nr 72; ślub 1895, akt nr 13.",
+          "Franciszek (drugi): urodzenie 1874, akt nr 73; zgon 1899, akt nr 4.",
+          "Marianna: urodzenie 1876, akt nr 74; zgon 1900, akt nr 12.",
+          "Sabina: ślub 1900, akt nr 31; zgon 1914, akt nr 3.",
+          "Jan: urodzenie 1881, akt nr 103.",
+          "Józefa: urodzenie 1883, akt nr 92; śluby 1909, akt nr 6, i 1918, akt nr 1; zgon 1920, akt nr 36.",
+          "Anna: urodzenie 1887, akt nr 115; ślub 1936, akt nr 14.",
+          "Stanisław: ślub 1902, akt nr 9; zgon 1905, akt nr 11."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      },
+      {
+       "tytul": "Małżeństwa dzieci",
+       "elementy": [
+        {
+         "punkty": [
+          "Kazimiera: w 1882 roku z Wojciechem Gryzem, synem Piotra i Franciszki z domu Brodziak.",
+          "Scholastyka: w 1884 roku z Piotrem Burzyńskim, synem Józefa i Marcjanny z domu Dobosz.",
+          "Lucyna Magdalena: w 1886 roku z Janem Kołłątajem, synem Macieja i Józefy z domu Potrzebowska.",
+          "Ludwika: w 1895 roku z Wojciechem Buzurem, synem Jakuba i Zofii z domu Kutkiewicz.",
+          "Stanisław: w 1902 roku z Marianną Ofiarą, córką Szymona i Marianny z domu Prasek.",
+          "Józefa: w 1909 roku z Michałem Miką, synem Tomasza i Ewy z domu Rudnickiej, a w 1918 roku ze Stanisławem Kwiatkowskim, synem Antoniego i Anny z domu Jarosz.",
+          "Anna: w 1936 roku, już pod nazwiskiem Wójcik, z Władysławem Malinowskim, synem Marka i Katarzyny z domu Sikorskiej."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tytul": "Do sprawdzenia",
+     "historie": [
+      {
+       "tytul": "Rodzice Urszuli i Józefa",
+       "elementy": [
+        {
+         "akapit": "Imiona rodziców obojga powinien podać ich akt ślubu, którego nie ma w indeksach. Lucyna Magdalena prawdopodobnie nie była pierwszym dzieckiem: Kazimiera wyszła za mąż już w 1882 roku, więc urodziła się raczej przed nią. Ślubu trzeba szukać przed 1865 rokiem, w Jedlińsku albo w rodzinnej parafii Urszuli."
+        },
+        {
+         "akapit": "Rodziców mogą podać także akty zgonu Urszuli i Józefa. Przy 20 latach różnicy wieku możliwe też, że Józef był wdowcem, ale żaden znany akt tego nie potwierdza."
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "jozefa-i-adam",
