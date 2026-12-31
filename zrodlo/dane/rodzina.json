@@ -41,6 +41,22 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "wojciech-dawidowski-1872": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "35. Ольшова Домбровка. Войцѣхъ Давидовски, Wojciech Dawidowski.",
+    "Состоялось въ Гловачовѣ двѣнадцатаго (двадцать четвертаго) февраля тысяча восемьсотъ семьдесятъ втораго года, въ часъ по полудни. Явились Якобъ Водзиньски, пятидесяти лѣтъ, и Піотръ Піонтковски, сорока лѣтъ отъ роду, земледѣльцы въ Ольшовей Домбровцѣ жительствующіе, и объявили, что въ этой же деревни девятаго (двадцать перваго) февраля текущаго года, въ шесть часовъ вечера, умеръ Войцѣхъ Давидовски, Wojciech Dawidowski, девяносто четырехъ лѣтъ отъ роду, нищій, сынъ неизвѣстныхъ родителей.",
+    "По наочномъ удостовѣреніи о кончинѣ Войцѣха Давидовскаго, Актъ сей объявляющимъ безграмотнымъ прочитанъ и затѣмъ Нами подписанъ.",
+    "Ксендзъ Владиславъ […]щинскій, Настоятель Гловачовскаго Прихода."
+   ],
+   "przeklad": [
+    "35. Olszowa Dąbrówka. Wojciech Dawidowski.",
+    "Działo się w Głowaczowie dwunastego (dwudziestego czwartego) lutego tysiąc osiemset siedemdziesiątego drugiego roku o pierwszej po południu. Stawili się Jakub Wodziński, lat pięćdziesiąt, i Piotr Piątkowski, lat czterdzieści, rolnicy zamieszkali w Olszowej Dąbrówce, i oświadczyli, że w tejże wsi dziewiątego (dwudziestego pierwszego) lutego bieżącego roku o szóstej wieczorem zmarł Wojciech Dawidowski, lat dziewięćdziesiąt cztery, żebrak, syn nieznanych rodziców.",
+    "Po naocznym przekonaniu się o zgonie Wojciecha Dawidowskiego akt ten został oświadczającym, niepiśmiennym, przeczytany, a następnie przez nas podpisany.",
+    "Ksiądz Władysław […]szczyński, proboszcz parafii Głowaczów."
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwisko świadka Wodzińskiego jest niepewne, a początku nazwiska księdza nie udało się odczytać."
+  },
   "urszula-fijolek-1913": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -230,7 +246,7 @@
        "tytul": "Rodzina Edwarda",
        "elementy": [
         {
-         "akapit": "Ojciec Edwarda, Kazimierz Herman, pochodził z Mogielnicy. Rodzina matki, Dawidowscy, mieszkała w Olszowej Dąbrówce i Sułkowie w parafii Głowaczów. Najstarszy znany przodek w tej linii to Wojciech Dawidowski, zmarły w 1872 roku."
+         "akapit": "Ojciec Edwarda, Kazimierz Herman, pochodził z Mogielnicy. Rodzina matki, Dawidowscy, mieszkała w Olszowej Dąbrówce i Sułkowie w parafii Głowaczów. Najstarszy znany przodek w tej linii to Wojciech Dawidowski, zmarły w 1872 roku w wieku 94 lat."
         },
         {
          "akapit": "Obie rodziny łączy jedna wieś: z Olszowej Dąbrowy (w aktach także Olszowa Dąbrówka) pochodziła i matka Teresy, i babcia Edwarda."
@@ -2336,14 +2352,23 @@
       "Nazwisko po mężu",
       "Dawidowska"
      ]
-    ]
+    ],
+    "uwaga": "Według notatek rodzinnych zmarła przed mężem. Akt zgonu Wojciecha o niej nie wspomina."
    },
    "on": {
     "imie": "Wojciech",
     "nazwisko": "Dawidowski",
+    "ur": "ok. 1778",
     "zm": "1872",
-    "zm_data": "2 lutego 1872",
-    "zm_miejsce": "Olszowa Dąbrówka"
+    "zm_data": "21 lutego 1872",
+    "zm_miejsce": "Olszowa Dąbrówka",
+    "fakty": [
+     [
+      "Wiek",
+      "94 lata (według aktu zgonu)"
+     ]
+    ],
+    "uwaga": "Według starego stylu zmarł 9 lutego. Rok urodzenia obliczony z wieku w akcie zgonu."
    },
    "lista_dzieci": [
     {
@@ -2354,21 +2379,29 @@
    ],
    "tresc": [
     {
-     "tytul": "Zapisy w księgach",
-     "lata": "1872",
+     "tytul": "Śmierć Wojciecha",
+     "lata": "21 lutego 1872",
      "historie": [
       {
-       "tytul": "Śmierć Wojciecha",
+       "tytul": "Akt zgonu Wojciecha",
        "elementy": [
         {
-         "akapit": "Wojciech zmarł w Olszowej Dąbrówce 2 lutego 1872 roku jako wdowiec (akt nr 35). Jego żona Marianna zmarła wcześniej, daty nie ustalono."
+         "zdjecie": {
+          "plik": "skany/wojciech-dawidowski-akt-zgonu-1872.jpg",
+          "podpis": "Akt zgonu Wojciecha Dawidowskiego, w języku rosyjskim",
+          "zrodlo": "Parafia Głowaczów, akt nr 35/1872. Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/2f6ade7a3e4ae91c96c1265426fda1b546f978189e53d2cd539542518a335dc9",
+          "szeroko": true
+         }
         },
         {
-         "przypis": {
-          "etykieta": "Źródło:",
-          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
-          "url": "https://geneteka.genealodzy.pl/"
-         }
+         "akapit": "Wojciech zmarł w Olszowej Dąbrówce 21 lutego 1872 roku o szóstej wieczorem. Miał 94 lata. W akcie zapisano go jako żebraka („нищій”), syna nieznanych rodziców."
+        },
+        {
+         "akapit": "Zgon zgłosili trzy dni później w Głowaczowie rolnicy z Olszowej Dąbrówki: Jakub Wodziński, lat 50, i Piotr Piątkowski, lat 40."
+        },
+        {
+         "akt": "wojciech-dawidowski-1872"
         }
        ]
       }
