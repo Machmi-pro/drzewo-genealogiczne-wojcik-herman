@@ -125,6 +125,12 @@
      "zmarła w 1913"
     ],
     [
+     "Walenty i Stanisław Fijołek",
+     "urszula-i-jozef",
+     "synowie Józefa z pierwszego małżeństwa, urodzeni w 1854 i 1858",
+     "r"
+    ],
+    [
      "Rodzeństwo Sabiny Fijołek",
      "urszula-i-jozef",
      "dziewięcioro, urodzone w latach 1865–1887",
@@ -166,6 +172,63 @@
      "Antoni i Marianna Burzyńscy",
      "marianna-i-antoni",
      "mieszkali tu w 1841"
+    ]
+   ]
+  },
+  {
+   "id": "jedlanka",
+   "n": "Jedlanka",
+   "kod": "9G33G3JX+24",
+   "reg": "jed",
+   "s": "gmina Jedlińsk; parafia Jedlińsk",
+   "e": [
+    [
+     "Józef Fijołek",
+     "urszula-i-jozef",
+     "urodzony 16 lutego 1823"
+    ],
+    [
+     "Magdalena Chełmińska",
+     "magdalena-i-jan",
+     "urodzona w 1802"
+    ],
+    [
+     "Ludwika i Marcin Chełmińscy",
+     "ludwika-i-marcin",
+     "tu urodziła się ich córka w 1802"
+    ]
+   ]
+  },
+  {
+   "id": "gutow",
+   "n": "Gutów",
+   "kod": "9G33G356+2V",
+   "reg": "jed",
+   "s": "gmina Jedlińsk; dawniej parafia Jankowice",
+   "e": [
+    [
+     "Jan Fijołek",
+     "magdalena-i-jan",
+     "urodzony w 1799"
+    ]
+   ]
+  },
+  {
+   "id": "jankowice",
+   "n": "Jankowice",
+   "kod": "9G33F2W6+V8",
+   "reg": "jed",
+   "s": "gmina Jedlińsk; dawny kościół parafialny",
+   "e": [
+    [
+     "Urszula Rybska",
+     "urszula-i-jozef",
+     "urodzona ok. 1839"
+    ],
+    [
+     "Sabina i Andrzej Rybscy",
+     "sabina-i-andrzej",
+     "tu urodziła się ich córka ok. 1839"
     ]
    ]
   },
@@ -214,6 +277,12 @@
      "urszula-i-jozef",
      "zmarła w 1920",
      "r"
+    ],
+    [
+     "Ludwika Bińkowska z d. Fijołek",
+     "urszula-i-jozef",
+     "córka Józefa z pierwszego małżeństwa, zmarła w 1924",
+     "r"
     ]
    ]
   },
@@ -233,6 +302,36 @@
      "Katarzyna Jadach i Karol Wójcik",
      "katarzyna-i-karol",
      "ślub 4 listopada 1861"
+    ],
+    [
+     "Urszula Rybska i Józef Fijołek",
+     "urszula-i-jozef",
+     "ślub 28 stycznia 1863"
+    ],
+    [
+     "Józef Fijołek i Marianna Walczak",
+     "urszula-i-jozef",
+     "pierwszy ślub Józefa, 15 listopada 1841"
+    ],
+    [
+     "Magdalena Chełmińska i Jan Fijołek",
+     "magdalena-i-jan",
+     "ślub 18 listopada 1821"
+    ],
+    [
+     "Magdalena Chełmińska",
+     "magdalena-i-jan",
+     "ochrzczona 24 maja 1802"
+    ],
+    [
+     "Andrzej Fiałkiewicz",
+     "katarzyna-i-andrzej",
+     "ochrzczony 30 listopada 1764"
+    ],
+    [
+     "Kunegunda i Ignacy Fiałkiewiczowie",
+     "kunegunda-i-ignacy",
+     "rodzice ochrzczonego w 1764"
     ],
     [
      "Helena Burzyńska i Józef Jadach",
