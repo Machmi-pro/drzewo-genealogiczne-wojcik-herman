@@ -40,6 +40,24 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "franciszka-dawidowska-1903": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "268. Ольшова Домбровка. Францишка Давидовска.",
+    "Состоялось въ Гловачовѣ, сентября седьмого (двадцатаго) дня, тысяча девятьсотъ третьяго года, въ четыре часа вечера. Явился лично Адамъ Давидовски (Adam Dawidowski), сорока лѣтъ отъ роду, земледѣлецъ, жительствующій въ деревнѣ Ольшова Домбровка, въ присутствіи Юзефа Сулковского, тридцати лѣтъ, и Яна Піонтковского, тридцати лѣтъ отъ роду, жителей деревни Ольшова Домбровка, и предъявилъ Намъ младенца женскаго пола, объявляя, что онъ родился въ деревнѣ Ольшова Домбровка, сентября пятаго (восьмнадцатаго) дня текущаго года, въ восемь часовъ утра, отъ законной его жены Юзефы урожденной Оклея (Józefy z Oklejów), тридцати четырехъ лѣтъ отъ роду.",
+    "Младенцу этому при Святомъ Крещеніи, совершенномъ сего числа Ксендзомъ Каролемъ Стржелецкимъ, мѣстнымъ викаріемъ, дано имя Францишка (Franciszka), а воспріемниками его были Михалъ Давидовски и Розалія Оклея.",
+    "Актъ сей по прочтеніи Нами подписанъ, присутствующіе при ономъ неграмотные.",
+    "К. В. Вол[…]евичъ Ч. Гр. С."
+   ],
+   "przeklad": [
+    "268. Olszowa Dąbrówka. Franciszka Dawidowska.",
+    "Działo się w Głowaczowie siódmego (dwudziestego) września tysiąc dziewięćset trzeciego roku o czwartej po południu. Stawił się osobiście Adam Dawidowski, lat czterdzieści, rolnik zamieszkały we wsi Olszowa Dąbrówka, w obecności Józefa Sułkowskiego, lat trzydzieści, i Jana Piątkowskiego, lat trzydzieści, mieszkańców wsi Olszowa Dąbrówka, i okazał nam dziecko płci żeńskiej, oświadczając, że urodziło się ono we wsi Olszowa Dąbrówka piątego (osiemnastego) września bieżącego roku o ósmej rano z jego prawowitej żony Józefy z domu Okleja, lat trzydzieści cztery.",
+    "Dziecku temu na chrzcie świętym, udzielonym tego dnia przez księdza Karola Strzeleckiego, miejscowego wikariusza, nadano imię Franciszka, a jego rodzicami chrzestnymi byli Michał Dawidowski i Rozalia Okleja.",
+    "Akt ten po odczytaniu został przez nas podpisany, obecni przy nim są niepiśmienni.",
+    "Ks. W. Woł[…]ewicz, urzędnik stanu cywilnego."
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Nazwisko księdza w podpisie jest nieczytelne w środku, miejsce to oznaczono […]."
+  },
   "jozef-wojcik-1911": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -466,11 +484,18 @@
     "imie": "Franciszka",
     "nazwisko": "Dawidowska",
     "ur": "1903",
+    "ur_data": "18 września 1903",
     "ur_miejsce": "Olszowa Dąbrówka",
     "ojciec": "Adam Dawidowski",
     "matka": "Józefa z d. Okleja",
     "rodzice": "jozefa-i-adam",
-    "uwaga": "Według przekazu rodzinnego nie wyszła za mąż i miała dzieci. Z imienia znana jest Józefa."
+    "fakty": [
+     [
+      "Chrzest",
+      "20 września 1903, Głowaczów"
+     ]
+    ],
+    "uwaga": "Według starego stylu urodzona 5 września, ochrzczona 7 września. Według przekazu rodzinnego nie wyszła za mąż i miała dzieci. Z imienia znana jest Józefa."
    },
    "on": {
     "imie": "",
@@ -487,14 +512,32 @@
    ],
    "tresc": [
     {
-     "tytul": "Zapisy w księgach",
+     "tytul": "Dzieciństwo Franciszki",
      "lata": "1903–1905",
      "historie": [
       {
-       "tytul": "Dzieciństwo Franciszki",
+       "tytul": "Akt urodzenia Franciszki",
        "elementy": [
         {
-         "akapit": "Franciszka urodziła się w Olszowej Dąbrówce w 1903 roku (akt nr 268), jako najmłodsze z siedmiorga znanych dzieci Adama i Józefy. Miała około dwóch lat, gdy w 1905 roku zmarły jej matka i siostra Helena."
+         "zdjecie": {
+          "plik": "skany/franciszka-dawidowska-akt-urodzenia-1903.jpg",
+          "podpis": "Akt urodzenia Franciszki Dawidowskiej, w języku rosyjskim",
+          "zrodlo": "Parafia Głowaczów, akt nr 268/1903. Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/67e3375e851e715483a9a2b812900bc35fea2551bc10f32fffa07e78eaf232f0",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Franciszka urodziła się w Olszowej Dąbrówce 18 września 1903 roku o ósmej rano, jako najmłodsze z siedmiorga znanych dzieci Adama i Józefy. Ojciec, rolnik, miał 40 lat, a matka 34."
+        },
+        {
+         "akapit": "Ochrzcił ją dwa dni później w Głowaczowie wikariusz, ksiądz Karol Strzelecki. Rodzicami chrzestnymi byli Michał Dawidowski i Rozalia Okleja. Michał to prawdopodobnie brat Adama, a Rozalia może być żoną Stanisława, brata Józefy; akt nie podaje pokrewieństwa. Świadkami byli Józef Sułkowski i Jan Piątkowski z Olszowej Dąbrówki, obaj po 30 lat."
+        },
+        {
+         "akt": "franciszka-dawidowska-1903"
+        },
+        {
+         "akapit": "Franciszka miała około dwóch lat, gdy w 1905 roku zmarły jej matka i siostra Helena."
         },
         {
          "przypis": {
@@ -751,6 +794,7 @@
    "ona": {
     "imie": "Józefa",
     "nazwisko": "Okleja",
+    "ur": "ok. 1869",
     "zm": "1905",
     "zm_miejsce": "Olszowa Dąbrówka",
     "ojciec": "Jan Okleja",
@@ -765,13 +809,13 @@
       "Nazwisko po mężu",
       "Dawidowska"
      ]
-    ]
+    ],
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Franciszki (34 lata w 1903 roku)."
    },
    "on": {
     "imie": "Adam",
     "nazwisko": "Dawidowski",
-    "ur": "przed 1871",
-    "ur_data": "prawdopodobnie przed 1871",
+    "ur": "ok. 1863",
     "ojciec": "Franciszek Dawidowski",
     "matka": "Marianna z d. Kliszewicz",
     "rodzice": "marianna-i-franciszek",
@@ -781,7 +825,7 @@
       "1888, Głowaczów"
      ]
     ],
-    "uwaga": "Aktu urodzenia nie znaleziono w przeszukanych księgach."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Franciszki (40 lat w 1903 roku). Aktu urodzenia Adama nie znaleziono w przeszukanych księgach."
    },
    "lista_dzieci": [
     {
@@ -810,7 +854,7 @@
     },
     {
      "imie": "Franciszka",
-     "opis": "ur. 1903, Olszowa Dąbrówka",
+     "opis": "ur. 18 września 1903, Olszowa Dąbrówka",
      "strona": "franciszka-dawidowska"
     }
    ],
@@ -1335,7 +1379,7 @@
    "lista_dzieci": [
     {
      "imie": "Józefa",
-     "opis": "zm. 1905, Olszowa Dąbrówka; mąż: Adam Dawidowski",
+     "opis": "ur. ok. 1869, zm. 1905, Olszowa Dąbrówka; mąż: Adam Dawidowski",
      "strona": "jozefa-i-adam"
     },
     {
@@ -1446,7 +1490,7 @@
    "lista_dzieci": [
     {
      "imie": "Adam",
-     "opis": "ur. prawdopodobnie przed 1871; żona: Józefa Okleja",
+     "opis": "ur. ok. 1863; żona: Józefa Okleja",
      "strona": "jozefa-i-adam"
     },
     {
