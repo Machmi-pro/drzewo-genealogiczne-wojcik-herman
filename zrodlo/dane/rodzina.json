@@ -872,7 +872,14 @@
    "ona": {
     "imie": "Antonina",
     "nazwisko": "Czubak",
+    "ojciec": "Kazimierz Czubak",
+    "matka": "Antonina z d. Fijałkowska",
+    "rodzice": "antonina-i-kazimierz",
     "fakty": [
+     [
+      "Ślub",
+      "1864, Goryń"
+     ],
      [
       "Nazwisko po mężu",
       "Okleja"
@@ -881,16 +888,82 @@
    },
    "on": {
     "imie": "Jan",
-    "nazwisko": "Okleja"
+    "nazwisko": "Okleja",
+    "ojciec": "Jakub Okleja",
+    "matka": "Marianna z d. Syrok",
+    "rodzice": "marianna-i-jakub",
+    "fakty": [
+     [
+      "Ślub",
+      "1864, Goryń"
+     ]
+    ]
    },
    "lista_dzieci": [
     {
      "imie": "Józefa",
-     "opis": "zm. 1905; po mężu Dawidowska",
+     "opis": "zm. 1905, Olszowa Dąbrówka; mąż: Adam Dawidowski",
      "strona": "jozefa-i-adam"
+    },
+    {
+     "imie": "Marcela",
+     "opis": "ur. 1873, parafia Brzóza"
+    },
+    {
+     "imie": "Stanisław",
+     "opis": "ur. 1878, Sułków; żona: Rozalia Matysiak"
+    },
+    {
+     "imie": "Marianna",
+     "opis": "zm. 1887, Sułków"
     }
    ],
-   "tresc": []
+   "tresc": [
+    {
+     "tytul": "Rodzina w aktach",
+     "lata": "1864–1900",
+     "historie": [
+      {
+       "tytul": "Antonina i Jan",
+       "elementy": [
+        {
+         "akapit": "Pobrali się w 1864 roku w parafii Goryń (akt nr 24). Znanych jest czworo ich dzieci. Córkę Marcelę zapisano w 1873 roku w parafii Brzóza, a najpóźniej od 1878 roku rodzina mieszkała w Sułkowie w parafii Głowaczów."
+        },
+        {
+         "punkty": [
+          "Marcela: urodzenie 1873, akt nr 48, parafia Brzóza.",
+          "Stanisław: urodzenie 1878, akt nr 81, Sułków.",
+          "Marianna: zgon 1887, akt nr 63, Sułków.",
+          "Józefa: ślub 1888, akt nr 52, Głowaczów; zgon 1905, akt nr 254, Olszowa Dąbrówka."
+         ]
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Goryń, Brzóza i Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      },
+      {
+       "tytul": "Ślub syna Stanisława",
+       "elementy": [
+        {
+         "akapit": "W 1900 roku Stanisław ożenił się w Głowaczowie z Rozalią Matysiak, córką Wawrzyńca i Ewy z domu Cwiek (akt nr 28)."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Głowaczów",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "marianna-i-franciszek",
@@ -920,7 +993,7 @@
       "Dawidowska"
      ]
     ],
-    "uwaga": "Według starego stylu zmarła 22 marca. Rok urodzenia obliczony z wieku w akcie zgonu."
+    "uwaga": "W indeksie ślubu syna Adama: Plesiewicz. Według starego stylu zmarła 22 marca. Rok urodzenia obliczony z wieku w akcie zgonu."
    },
    "on": {
     "imie": "Franciszek",
@@ -1044,6 +1117,14 @@
      "tytul": "Do sprawdzenia",
      "historie": [
       {
+       "tytul": "Nazwisko rodowe Marianny",
+       "elementy": [
+        {
+         "akapit": "W indeksie ślubu syna Adama z 1888 roku (akt nr 52) matka pana młodego nosi nazwisko Plesiewicz, a nie Kliszewicz. To może być inny zapis tego samego nazwiska albo błąd odczytu. Rozstrzygnie to skan aktu."
+        }
+       ]
+      },
+      {
        "tytul": "Ślub Agnieszki Dawidowskiej w 1906 roku",
        "elementy": [
         {
@@ -1138,6 +1219,104 @@
     }
    ],
    "tresc": []
+  },
+  {
+   "id": "antonina-i-kazimierz",
+   "pokolenie": 6,
+   "podtytul": "rodzice Antoniny Czubak",
+   "ona": {
+    "imie": "Antonina",
+    "nazwisko": "Fijałkowska",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Czubak"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Kazimierz",
+    "nazwisko": "Czubak"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Antonina",
+     "opis": "ślub w 1864; po mężu Okleja",
+     "strona": "antonina-i-jan"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1864",
+     "historie": [
+      {
+       "tytul": "Ślub dziecka",
+       "elementy": [
+        {
+         "akapit": "Kazimierz i Antonina są znani z aktu ślubu córki Antoniny z Janem Okleją, spisanego w parafii Goryń w 1864 roku."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Goryń (akt ślubu nr 24 z 1864 roku)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marianna-i-jakub",
+   "pokolenie": 6,
+   "podtytul": "rodzice Jana Okleja",
+   "ona": {
+    "imie": "Marianna",
+    "nazwisko": "Syrok",
+    "fakty": [
+     [
+      "Nazwisko po mężu",
+      "Okleja"
+     ]
+    ]
+   },
+   "on": {
+    "imie": "Jakub",
+    "nazwisko": "Okleja"
+   },
+   "lista_dzieci": [
+    {
+     "imie": "Jan",
+     "opis": "ślub w 1864; żona: Antonina Czubak",
+     "strona": "antonina-i-jan"
+    }
+   ],
+   "tresc": [
+    {
+     "tytul": "Zapisy w księgach",
+     "lata": "1864",
+     "historie": [
+      {
+       "tytul": "Ślub dziecka",
+       "elementy": [
+        {
+         "akapit": "Jakub i Marianna są znani z aktu ślubu syna Jana z Antoniną Czubak, spisanego w parafii Goryń w 1864 roku."
+        },
+        {
+         "przypis": {
+          "etykieta": "Źródło:",
+          "tekst": "Geneteka, indeksy metrykalne parafii Goryń (akt ślubu nr 24 z 1864 roku)",
+          "url": "https://geneteka.genealodzy.pl/"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
