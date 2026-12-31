@@ -256,6 +256,47 @@
      "jozefa-i-adam",
      "zmarła w 1905",
      "r"
+    ],
+    [
+     "Stanisław Okleja",
+     "antonina-i-jan",
+     "urodzony w 1878",
+     "r"
+    ],
+    [
+     "Marianna Okleja",
+     "antonina-i-jan",
+     "zmarła w 1887",
+     "r"
+    ]
+   ]
+  },
+  {
+   "id": "goryn",
+   "n": "Goryń",
+   "kod": "9G33G7RC+88",
+   "reg": "glo",
+   "s": "gmina Jastrzębia; kościół parafialny",
+   "e": [
+    [
+     "Antonina Czubak i Jan Okleja",
+     "antonina-i-jan",
+     "ślub w 1864"
+    ]
+   ]
+  },
+  {
+   "id": "brzoza",
+   "n": "Brzóza",
+   "kod": "9G33J82W+4M",
+   "reg": "glo",
+   "s": "gmina Głowaczów; kościół parafialny",
+   "e": [
+    [
+     "Marcela Okleja",
+     "antonina-i-jan",
+     "urodzenie zapisane w 1873",
+     "r"
     ]
    ]
   },
@@ -301,6 +342,12 @@
      "Józef Dawidowski i Agnieszka Sumińska",
      "marianna-i-franciszek",
      "ślub w 1895",
+     "r"
+    ],
+    [
+     "Stanisław Okleja i Rozalia Matysiak",
+     "antonina-i-jan",
+     "ślub w 1900",
      "r"
     ]
    ]
