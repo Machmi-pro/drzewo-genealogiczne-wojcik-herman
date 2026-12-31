@@ -476,24 +476,6 @@
        ]
       }
      ]
-    },
-    {
-     "tytul": "Do sprawdzenia",
-     "historie": [
-      {
-       "tytul": "Niezgodności w aktach",
-       "elementy": [
-        {
-         "punkty": [
-          "Wiek Stanisława: według daty urodzenia z 1865 roku miał przy pierwszym ślubie 35 lat (w akcie 30), a przy drugim 48 (w akcie 40). Rok 1865 potwierdza akt urodzenia syna Józefa z 1911 roku, w którym Stanisław ma 46 lat.",
-          "Wiek syna Jana: według daty urodzenia miał w chwili śmierci 34 lata, w akcie zgonu zapisano 36.",
-          "Pierwszy syn Jan: nie znaleziono aktu urodzenia, data jest obliczona z wieku w akcie zgonu nr 61 z 1905 roku.",
-          "Parafia: indeksy podają dla Urbanowa Jedlińsk, a notatki rodzinne Bierwce."
-         ]
-        }
-       ]
-      }
-     ]
     }
    ]
   },
@@ -1002,22 +984,6 @@
           "tekst": "Geneteka, indeksy metrykalne parafii Jedlińsk (indeksujący: Krzysztof_C, Krasińska_Danuta)",
           "url": "https://geneteka.genealodzy.pl/"
          }
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "tytul": "Do sprawdzenia",
-     "historie": [
-      {
-       "tytul": "Rodzice Urszuli i Józefa",
-       "elementy": [
-        {
-         "akapit": "Imiona rodziców obojga powinien podać ich akt ślubu, którego nie ma w indeksach. Lucyna Magdalena prawdopodobnie nie była pierwszym dzieckiem: Kazimiera wyszła za mąż już w 1882 roku, więc urodziła się raczej przed nią. Ślubu trzeba szukać przed 1865 rokiem, w Jedlińsku albo w rodzinnej parafii Urszuli."
-        },
-        {
-         "akapit": "Rodziców mogą podać także akty zgonu Urszuli i Józefa. Przy 20 latach różnicy wieku możliwe też, że Józef był wdowcem, ale żaden znany akt tego nie potwierdza."
         }
        ]
       }
@@ -1885,30 +1851,6 @@
         },
         {
          "akt": "marianna-dawidowska-1912"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "tytul": "Do sprawdzenia",
-     "historie": [
-      {
-       "tytul": "Nazwisko rodowe Marianny",
-       "elementy": [
-        {
-         "akapit": "W akcie ślubu syna Adama z 1888 roku (akt nr 52) ksiądz zapisał nazwisko matki po rosyjsku i po polsku: „z Plesiewiczów”. To nie jest więc błąd indeksu. Akt zgonu Marianny z 1912 roku podaje równie wyraźnie „z Kliszewiczów”. Imię, mąż Franciszek i wieś się zgadzają, więc chodzi o tę samą osobę, a w drzewie zostaje nazwisko Kliszewicz. Rozstrzygnąć może skan aktu ślubu Marianny i Franciszka z 1861 roku (akt nr 39)."
-        }
-       ]
-      },
-      {
-       "tytul": "Ślub Agnieszki Dawidowskiej w 1906 roku",
-       "elementy": [
-        {
-         "akapit": "W 1906 roku Agnieszka Dawidowska wyszła za Franciszka Osieckiego, syna Władysława i Magdaleny Suchodolskiej (akt nr 55). W notatkach uznano ją za córkę Andrzeja, a na tej podstawie przypisano Andrzejowi żonę Zofię Pająk."
-        },
-        {
-         "akapit": "Andrzej miał wtedy jednak najwyżej 33 lata. Bardziej prawdopodobne, że to wdowa po jego bracie Józefie, Agnieszka z domu Sumińska: jej rodzice to właśnie Andrzej i Zofia Pająk, a Józef zmarł w tym samym roku (akt nr 3, więc raczej na początku roku). Rozstrzygnie to skan aktu nr 55, dlatego żona i córka Andrzeja nie są wpisane do drzewa."
         }
        ]
       }
