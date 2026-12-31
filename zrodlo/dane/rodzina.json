@@ -40,6 +40,24 @@
    ],
    "uwaga": "Odczyt ze skanu. „Zdzar” to Żdżary (dziś Stare Żdżary), a „Jakowice” to Jankowice: Słownik geograficzny Królestwa Polskiego podaje Suków w parafii Jankowice."
   },
+  "jozefa-i-adam-1888": {
+   "jezyk": "rosyjski",
+   "oryginal": [
+    "№ 52. Сулковъ. Адамъ Давидовскій съ Юзефою Оклея.",
+    "Состоялось въ Гловачовѣ шестнадцатаго (двадцать восьмаго) ноября тысяча восемьсотъ восемьдесятъ восьмаго года, въ десять часовъ утра. Объявляемъ, что въ присутствіи свидѣтелей Антона Мыцекъ, тридцати лѣтъ, и Вавржынца Рембисъ, тридцати восьми лѣтъ отъ роду, крестьянъ жительствующихъ въ деревнѣ Сулковъ, заключено сего числа религіозный брачный союзъ между Адамомъ Давидовскимъ (Adamem Dawidowskim), холостымъ крестьяниномъ, уроженцемъ деревни Ольшова Домбрувка здѣшняго прихода, сыномъ покойнаго Францишка Давидовскаго (Franciszka Dawidowskiego) и остающей въ живыхъ его жены Маріянны урожденной Плесевичъ (Maryanny z Plesiewiczów), двадцати семи лѣтъ отъ роду, жительствующимъ въ деревнѣ Ольшова Домбрувка при родной матери, и Юзефою Оклея (Józefą Okleja), дѣвицею, родившеюся въ деревнѣ Вержховины Горыньскаго прихода, дочерью крестьянъ Яна Оклея (Jana Okleja) и жены его Антонины урожденной Чубакъ (Antoniny z Czubaków), двадцати двухъ лѣтъ отъ роду, жительствующею въ деревнѣ Сулковъ при своихъ родителяхъ.",
+    "Браку сему предшествовало три оглашенія въ воскресные дни, а именно: тридцатаго октября (одинадцатаго ноября), шестаго (восемьнадцатаго) ноября и тринадцатаго (двадцать пятаго) ноября текущаго года, опубликованныя въ здѣшнемъ приходскомъ костелѣ. Новобрачные объявляютъ, что они никакаго брачнаго договора между собою не заключили.",
+    "Актъ сей присутствующимъ неграмотнымъ прочитанъ, затѣмъ Нами подписанъ.",
+    "Кс. Ев. Пик[…], чин. граж. состоянія."
+   ],
+   "przeklad": [
+    "Nr 52. Sułków. Adam Dawidowski z Józefą Okleja.",
+    "Działo się w Głowaczowie szesnastego (dwudziestego ósmego) listopada tysiąc osiemset osiemdziesiątego ósmego roku o dziesiątej rano. Oświadczamy, że w obecności świadków Antoniego Mycka, lat trzydzieści, i Wawrzyńca Rębisia, lat trzydzieści osiem, włościan zamieszkałych we wsi Sułków, zawarto dziś religijny związek małżeński między Adamem Dawidowskim, kawalerem, włościaninem, urodzonym we wsi Olszowa Dąbrówka tutejszej parafii, synem nieżyjącego Franciszka Dawidowskiego i pozostającej przy życiu jego żony Marianny z domu Plesiewicz, lat dwadzieścia siedem, zamieszkałym we wsi Olszowa Dąbrówka przy matce, a Józefą Okleja, panną, urodzoną we wsi Wierzchowiny parafii Goryń, córką włościan Jana Okleja i jego żony Antoniny z domu Czubak, lat dwadzieścia dwa, zamieszkałą we wsi Sułków przy swoich rodzicach.",
+    "Ślub ten poprzedziły trzy zapowiedzi, ogłoszone w tutejszym kościele parafialnym w niedziele: trzydziestego października (jedenastego listopada), szóstego (osiemnastego) listopada i trzynastego (dwudziestego piątego) listopada bieżącego roku. Nowożeńcy oświadczają, że nie zawarli między sobą żadnej umowy przedślubnej.",
+    "Akt ten obecnym, niepiśmiennym, został przeczytany, a następnie przez nas podpisany.",
+    "Ks. Ew. Pik[…], urzędnik stanu cywilnego."
+   ],
+   "uwaga": "Odczyt ze skanu. Podwójne daty to stary i nowy styl. Niepewne jest nazwisko świadka Mycka, a nazwiska księdza w podpisie nie udało się odczytać w całości. Nazwisko matki Adama, Plesiewicz, jest w akcie wyraźne, ale różni się od aktu jej zgonu, w którym zapisano Kliszewicz."
+  },
   "franciszka-dawidowska-1903": {
    "jezyk": "rosyjski",
    "oryginal": [
@@ -794,7 +812,8 @@
    "ona": {
     "imie": "Józefa",
     "nazwisko": "Okleja",
-    "ur": "ok. 1869",
+    "ur": "ok. 1866",
+    "ur_miejsce": "Wierzchowiny, parafia Goryń",
     "zm": "1905",
     "zm_miejsce": "Olszowa Dąbrówka",
     "ojciec": "Jan Okleja",
@@ -803,29 +822,30 @@
     "fakty": [
      [
       "Ślub",
-      "1888, Głowaczów"
+      "28 listopada 1888, Głowaczów"
      ],
      [
       "Nazwisko po mężu",
       "Dawidowska"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Franciszki (34 lata w 1903 roku)."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (22 lata). Według aktu urodzenia córki Franciszki z 1903 roku byłby to rok ok. 1869."
    },
    "on": {
     "imie": "Adam",
     "nazwisko": "Dawidowski",
-    "ur": "ok. 1863",
+    "ur": "ok. 1861",
+    "ur_miejsce": "Olszowa Dąbrówka",
     "ojciec": "Franciszek Dawidowski",
     "matka": "Marianna z d. Kliszewicz",
     "rodzice": "marianna-i-franciszek",
     "fakty": [
      [
       "Ślub",
-      "1888, Głowaczów"
+      "28 listopada 1888, Głowaczów"
      ]
     ],
-    "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Franciszki (40 lat w 1903 roku). Aktu urodzenia Adama nie znaleziono w przeszukanych księgach."
+    "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (27 lat). Według aktu urodzenia córki Franciszki z 1903 roku byłby to rok ok. 1863. Aktu urodzenia Adama nie znaleziono w przeszukanych księgach."
    },
    "lista_dzieci": [
     {
@@ -860,6 +880,38 @@
    ],
    "tresc": [
     {
+     "tytul": "Ślub",
+     "lata": "28 listopada 1888",
+     "historie": [
+      {
+       "tytul": "Akt ślubu Józefy i Adama",
+       "elementy": [
+        {
+         "zdjecie": {
+          "plik": "skany/jozefa-i-adam-akt-slubu-1888.jpg",
+          "podpis": "Akt ślubu Józefy i Adama, w języku rosyjskim",
+          "zrodlo": "Parafia Głowaczów, akt nr 52/1888 (duplikat aktów z 1888 roku). Szukaj w Archiwach",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/3319f89a8f641588a1f9d33c5b64c45e74d5b81aeac2c0d639f8d31fc21bb057",
+          "szeroko": true
+         }
+        },
+        {
+         "akapit": "Józefa i Adam pobrali się w Głowaczowie 28 listopada 1888 roku o dziesiątej rano. Zapowiedzi ogłoszono w trzy kolejne niedziele: 11, 18 i 25 listopada. Umowy przedślubnej nie zawarli."
+        },
+        {
+         "akapit": "Adam miał 27 lat, był kawalerem i mieszkał z matką w Olszowej Dąbrówce, gdzie się urodził. Jego ojciec Franciszek już nie żył. Józefa miała 22 lata. Urodziła się we wsi Wierzchowiny w parafii Goryń, a mieszkała z rodzicami, Janem i Antoniną z domu Czubak, w Sułkowie."
+        },
+        {
+         "akapit": "Świadkami byli dwaj włościanie z Sułkowa: Antoni Mycek, lat 30, i Wawrzyniec Rębiś, lat 38."
+        },
+        {
+         "akt": "jozefa-i-adam-1888"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "tytul": "Rodzina w aktach",
      "lata": "1888–1905",
      "historie": [
@@ -867,7 +919,7 @@
        "tytul": "Józefa i Adam",
        "elementy": [
         {
-         "akapit": "Pobrali się w Głowaczowie w 1888 roku (akt nr 52). Najpierw mieszkali w Sułkowie, a najpóźniej od 1893 roku w Olszowej Dąbrówce. Mieli siedmioro znanych dzieci."
+         "akapit": "Po ślubie najpierw mieszkali w Sułkowie, a najpóźniej od 1893 roku w Olszowej Dąbrówce. Mieli siedmioro znanych dzieci."
         },
         {
          "akapit": "W 1893 roku stracili dwóch synów, Franciszka i Stanisława. W 1905 roku zmarły córka Helena (akt nr 248) i Józefa (akt nr 254)."
@@ -1379,7 +1431,7 @@
    "lista_dzieci": [
     {
      "imie": "Józefa",
-     "opis": "ur. ok. 1869, zm. 1905, Olszowa Dąbrówka; mąż: Adam Dawidowski",
+     "opis": "ur. ok. 1866, Wierzchowiny, zm. 1905, Olszowa Dąbrówka; mąż: Adam Dawidowski",
      "strona": "jozefa-i-adam"
     },
     {
@@ -1404,7 +1456,7 @@
        "tytul": "Antonina i Jan",
        "elementy": [
         {
-         "akapit": "Pobrali się w 1864 roku w parafii Goryń (akt nr 24). Znanych jest czworo ich dzieci. Córkę Marcelę zapisano w 1873 roku w parafii Brzóza, a najpóźniej od 1878 roku rodzina mieszkała w Sułkowie w parafii Głowaczów."
+         "akapit": "Pobrali się w 1864 roku w parafii Goryń (akt nr 24). Znanych jest czworo ich dzieci. Józefa urodziła się około 1866 roku we wsi Wierzchowiny w parafii Goryń. Córkę Marcelę zapisano w 1873 roku w parafii Brzóza, a najpóźniej od 1878 roku rodzina mieszkała w Sułkowie w parafii Głowaczów."
         },
         {
          "punkty": [
@@ -1490,7 +1542,7 @@
    "lista_dzieci": [
     {
      "imie": "Adam",
-     "opis": "ur. ok. 1863; żona: Józefa Okleja",
+     "opis": "ur. ok. 1861, Olszowa Dąbrówka; żona: Józefa Okleja",
      "strona": "jozefa-i-adam"
     },
     {
@@ -1625,7 +1677,7 @@
        "tytul": "Nazwisko rodowe Marianny",
        "elementy": [
         {
-         "akapit": "W indeksie ślubu syna Adama z 1888 roku (akt nr 52) matka pana młodego nosi nazwisko Plesiewicz. Akt zgonu z 1912 roku podaje wyraźnie, po rosyjsku i po polsku, „z Kliszewiczów”, więc Plesiewicz to najpewniej błąd zapisu lub odczytu. Skan aktu ślubu pokaże, który z nich."
+         "akapit": "W akcie ślubu syna Adama z 1888 roku (akt nr 52) ksiądz zapisał nazwisko matki po rosyjsku i po polsku: „z Plesiewiczów”. To nie jest więc błąd indeksu. Akt zgonu Marianny z 1912 roku podaje równie wyraźnie „z Kliszewiczów”. Imię, mąż Franciszek i wieś się zgadzają, więc chodzi o tę samą osobę, a w drzewie zostaje nazwisko Kliszewicz. Rozstrzygnąć może skan aktu ślubu Marianny i Franciszka z 1861 roku (akt nr 39)."
         }
        ]
       },

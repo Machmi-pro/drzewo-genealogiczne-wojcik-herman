@@ -259,6 +259,11 @@
      "urodzona 18 września 1903"
     ],
     [
+     "Adam Dawidowski",
+     "jozefa-i-adam",
+     "urodzony ok. 1861"
+    ],
+    [
      "Józefa z d. Okleja",
      "jozefa-i-adam",
      "zmarła w 1905"
@@ -330,6 +335,11 @@
    "s": "gmina Stromiec; w aktach parafia Głowaczów",
    "e": [
     [
+     "Józefa Okleja",
+     "jozefa-i-adam",
+     "mieszkała tu z rodzicami w 1888"
+    ],
+    [
      "Franciszek i Stanisław Dawidowscy",
      "jozefa-i-adam",
      "urodzeni w 1889 i 1891",
@@ -352,6 +362,20 @@
      "antonina-i-jan",
      "zmarła w 1887",
      "r"
+    ]
+   ]
+  },
+  {
+   "id": "wierzchowiny",
+   "n": "Wierzchowiny",
+   "kod": "9G33H5GW+64",
+   "reg": "glo",
+   "s": "gmina Jedlińsk; w aktach parafia Goryń",
+   "e": [
+    [
+     "Józefa Okleja",
+     "jozefa-i-adam",
+     "urodzona ok. 1866"
     ]
    ]
   },
@@ -420,7 +444,7 @@
     [
      "Józefa Okleja i Adam Dawidowski",
      "jozefa-i-adam",
-     "ślub w 1888"
+     "ślub 28 listopada 1888"
     ],
     [
      "Marianna Kliszewicz i Franciszek Dawidowski",
